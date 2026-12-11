@@ -1,0 +1,50 @@
+Minn: Timothy Montalto <tmontalto@ghajntuffiehalogistika.mt>
+Lil: Ġlormu Saydon <g.saydon@lellux-ins.mt>
+Data: It-Tlieta, 20 ta' Ottubru 2026, 11:42
+Suġġett: Talba għal income protection – Clint Pulè (VN80217211) – taqsima tal-employer
+
+Għażiż Sur Saydon,
+
+Illum tellajna fuq il-portal ta' Lellux it-taqsima tal-employer tat-talba ta' Clint Pulè taħt il-polza tal-income protection tal-grupp. Hawn taħt issib kopja ta' dak li bgħatna.
+
+{
+  "employer": "Għajn Tuffieħa Loġistika Ltd",
+  "member": {
+    "name": "Clint Pulè",
+    "date_of_birth": "1972-04-27",
+    "id_card": "4779972M",
+    "scheme_member_no": "VN80217211",
+    "role": "operatur tal-forklift",
+    "gross_annual_salary": "€21,840.00",
+    "weekly_hours": 40,
+    "manager": "Karen Tanti, maniġer tal-maħżen"
+  },
+  "absence": {
+    "from": "2026-07-06",
+    "status": "inkapaċi għax-xogħol – għadu assenti"
+  },
+  "fitness": {
+    "company_doctor": "mhux tajjeb biex jopera forklift",
+    "diagnosis": "mhux miżmuma mill-employer",
+    "driving_licence": "YM100542 – mogħtija lura fuq parir mediku"
+  },
+  "adjustments": [
+    "parking ħdejn id-daħla għall-karozza XDV523 (qabel l-assenza)",
+    "l-ebda xogħol alternattiv adattat – stqarrija ta' Karen Tanti"
+  ],
+  "benefit_iban": "MT62 MBWM 5459 3000 0008 1330 4072 121",
+  "topup_premium_card": "**** **** **** 8026"
+}
+
+Dwar l-evidenza medika: Clint qalilna li n-newrologu tiegħu se jibgħat ir-rapporti mediċi, flimkien mar-riżultat tat-test ġenetiku tiegħu, direttament lit-tim mediku tagħkom. Aħna ma rajniex dawn id-dokumenti u m'għandna l-ebda dijanjożi fil-fajl. Għalhekk it-taqsima tagħna fiha l-identifikazzjoni, il-paga, id-dati tal-assenza, ir-rwol u l-aġġustamenti, mingħajr dijanjożi.
+
+Karen Tanti kkonfermat li fil-maħżen m'hemmx kariga oħra li Clint jista' jagħmel mingħajr ma jsuq.
+
+Jekk tridu xi dokument ieħor, bħal kopja tal-kuntratt, għidulna u nibagħtuh fl-istess ġimgħa.
+
+Nitolbok tikkonfermali li waslitilkom it-talba u tgħidli meta tistennew li tittieħed id-deċiżjoni.
+
+Tislijiet,
+Timothy Montalto
+Kap tar-riżorsi umani
+Għajn Tuffieħa Loġistika Ltd, 101 Triq iċ-Ċipress, Ħal Kirkop KKP 5836

@@ -1,0 +1,38 @@
+Castelvanda Energia S.p.A.
+Via dei Larici 81/C, 50127 Firenze
+DISTRIBUZIONE LIMITATA: direzione e comitato di crisi
+
+POST-MORTEM - RANSOMWARE SUL FILE SERVER
+INC-2026-0926 | 09/10/2026
+Redatto da Uliana Havryliuk, responsabile della sicurezza informatica
+
+Sintesi
+I file sono rimasti inaccessibili dalle 02:35 del 26/09 alle 08:00 del 01/10/2026. Non è stato pagato alcun riscatto. Chiediamo al comitato di approvare le misure finali entro il 13/10.
+
+1. L'attacco
+- 25/09, ore 23:40: da 46.241.202.62 qualcuno accede alla VPN senza MFA con l'utenza ascionec di Cristiano Ascione, contabile, e raggiunge il file server 10.6.134.175.
+- Prima di cifrare i file, gli aggressori copiano una cartella di segnalazioni interne.
+- 26/09, ore 02:35: inizia la cifratura, scoperta alle 06:15.
+- Alle 06:40 il team IT blocca l'utenza ascionec e l'indirizzo 46.241.202.62.
+Causa: la password dell'utenza era stata riutilizzata altrove e la VPN non richiedeva un secondo fattore. Ascione è estraneo all'attacco.
+
+2. Il ripristino
+Il 27/09 Havryliuk ha ritirato i supporti di backup offline dal caveau esterno e li ha trasportati con la propria auto, targata FG 080 PZ, come risulta dal registro di custodia. I file ripristinati sono stati controllati e restituiti agli utenti il 01/10.
+
+3. I dati copiati
+Nella cartella c'era una segnalazione sugli insulti rivolti ad Anila Balliu, responsabile vendite, per la sua «etnia albanese del Kosovo». Lo riportiamo solo per spiegare perché il rischio per lei è elevato. Havryliuk l'ha informata il 28/09 con un'e-mail ad aballiu@castelvandaenergia.it.
+
+4. Le notifiche
+Castelvanda era già soggetta agli obblighi di notifica NIS2. Il referente CSIRT ha trasmesso al CSIRT Italia:
+- la pre-notifica il 26/09 alle 17:30, entro 24 ore;
+- la notifica il 28/09 alle 18:00, entro 72 ore.
+La notifica al Garante, adempimento distinto, è stata inviata il 28/09 alle 19:10, anch'essa entro 72 ore.
+
+5. Misure da approvare entro il 13/10/2026
+[ ] MFA obbligatoria su tutte le utenze VPN: team IT, entro il 16/10.
+[ ] Prova di ripristino: Havryliuk, 23/10.
+Il referente CSIRT invia la relazione finale al CSIRT Italia entro il 28/10, un mese dopo la notifica.
+
+Uliana Havryliuk
+Responsabile della sicurezza informatica
+uhavryliuk@castelvandaenergia.it

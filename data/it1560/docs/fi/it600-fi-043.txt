@@ -1,0 +1,20 @@
+Tiketti #20261027-118 | Tila: Uusi | Prioriteetti: normaali
+Otsikko: Pääkäyttäjäoikeus palkkajärjestelmään: Marko Uusikylä (P015426)
+Lähettäjä: toimistopäällikkö, Muhola Asianajotoimisto Oy
+Vastaanottaja: IT (palkkajärjestelmän toimittajan tuelle välitetään vain tunnus, rooli ja aloituspäivä)
+
+Hei,
+
+siirrämme palkanlaskennan ulkoistuskumppanilta omaksi toiminnoksi. Marko Uusikylä, IT-tukihenkilö, toimii jatkossa palkkajärjestelmän teknisenä pääkäyttäjänä.
+
+Taustatarkistus: luottotiedot tarkistettu 20.10. työelämän tietosuojalain 7 §:n perusteella (erityistä luotettavuutta edellyttävä tehtävä, ennakkoilmoitus annettu 15.10.). Tarkistus ei estä tehtävää. Tulos säilytetään vain HR:ssä.
+
+Oikeudet: admin-rooli, ei maksuerien hyväksyntää (neljän silmän periaate).
+Tunnus: uusikylam, MFA laiteavaimella.
+
+Marko on sairauslomalla 1.11. asti, joten pyydämme aktivointia vasta paluun jälkeen.
+
+Pyydetty aloitus: 2.11.2026. Hyväksyjä: osakas (hyväksytty 27.10.). IT tilaa aktivoinnin toimittajalta ja vahvistaa sen tähän tikettiin.
+
+Terveisin
+toimistopäällikkö

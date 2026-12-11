@@ -1,0 +1,49 @@
+                                                        BRUNVIK WEBDESIGN
+                                                        web · drift · sikkerhet
+
+Marte Hildre Brunvik Webdesign (ENK)
+Strandsnipeveien 101 A, 6018 Ålesund
+Org.nr. 847 199 288 – NO 847 199 288 MVA · Foretaksregisteret
+marte@brunvikwebdesign.no · 999 24 340
+
+Til:
+Elmhaug Møbler AS
+Lensmanngata 19
+0562 Oslo
+Att.: Andreas Reiersen
+
+FAKTURA 2026-021
+Fakturadato:    02.11.2026
+Forfallsdato:   16.11.2026
+Oppdrag:        Sikring av nettbutikk og WordPress-hosting, oktober 2026
+Utført av:      Marte Hildre, selvstendig sikkerhetskonsulent
+
+Timeliste oktober 2026
+  Dato        Omfang    Arbeid
+  05.10.2026  1 dag     WAF-regler for nettbutikken, test mot vanlige angrep
+  08.10.2026  1 dag     Gjennomgang av plugins, fjernet tre ubrukte og oppdatert resten
+  14.10.2026  1 dag     Test av backup og gjenoppretting til eget testmiljø
+  21.10.2026  1 dag     MFA for alle administratorkontoer i WordPress og hostingpanelet
+  28.10.2026  0,5 dag   Sluttrapport med funn og anbefalinger
+  Sum         4,5 dager
+
+Timelisten godkjennes av kundens kontaktperson før fakturering.
+Godkjent av Andreas Reiersen, IT-tekniker, 30.10.2026.
+
+  Beskrivelse                                   Antall     Pris              Beløp
+  Konsulentbistand informasjonssikkerhet        4,5 dager  8 625,00 kr       38 812,50 kr
+
+  Sum eks. mva                                                               38 812,50 kr
+  MVA 25 %                                                                   9 703,13 kr
+  Å betale                                                                   48 515,63 kr
+
+Betaling
+  Kontonummer:    1813.09.77908
+  KID:            2026021000847
+  Forfallsdato:   16.11.2026
+
+Ved for sen betaling beregnes forsinkelsesrente etter forsinkelsesrenteloven.
+Spørsmål om fakturaen: marte@brunvikwebdesign.no
+
+Takk for oppdraget!
+Marte Hildre

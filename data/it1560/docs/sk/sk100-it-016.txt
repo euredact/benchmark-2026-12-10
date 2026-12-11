@@ -1,0 +1,40 @@
+ANALÝZA PHISHINGOVEJ KAMPANE ZO 14. OKTÓBRA 2026
+Správa s obmedzeným prístupom
+
+Pripravil: Richard Krajčík, IT konzultant, Tehlomil Kybernetická bezpečnosť a. s.
+Pre: Rakytava Reality s. r. o. – Kristián Pokojný, sieťový inžinier, a zodpovedná osoba
+Dátum: 19. októbra 2026
+
+Záver
+Cieľom kampane boli prihlasovacie údaje. Útočník získal heslo k jednému účtu, ktorý používa Viktor Kožuch, pracovník IT podpory. Heslo je zmenené. Od 9:18, keď ho útočník získal, sme nezistili žiadne cudzie prihlásenie. Treba ešte skontrolovať verejné profily ostatných zamestnancov.
+
+1. Odkiaľ mal útočník informácie
+Kožuch mal na adrese https://git.rakytavareality.sk/kozuch.viktor omylom verejný profil. Písal v ňom, že po operácii chrbtice pracuje z domu. Útočník túto poznámku prevzal do správy, v ktorej mu ponúkol príspevok na ergonomickú stoličku. Uvádzame ju len raz, aby bolo jasné, prečo správa pôsobila dôveryhodne.
+
+2. Priebeh
+
+| Čas | Udalosť |
+|---|---|
+| 9:12 | Správa prišla na kozuch.viktor@rakytavareality.sk. |
+| 9:18 | Kožuch zadal pracovné heslo a údaje súkromnej karty na falošnej stránke (63.179.184.140). |
+| 9:25 | Uvedomil si chybu a zavolal sieťovému inžinierovi Kristiánovi Pokojnému. |
+| do 9:31 | Pokojný zmenil heslo a ukončil všetky aktívne relácie. |
+| 9:40 | Banka na Kožuchovu žiadosť zablokovala kartu. |
+
+Podľa logov sa od zadania hesla o 9:18 do účtu kozuch.viktor@rakytavareality.sk nikto cudzí neprihlásil ani pred zmenou hesla, ani po nej.
+
+3. Karta a ďalšie schránky
+Kartu uvádzame len v tvare 5324 **** **** 8721. Kožuch na nej nezistil žiadnu neoprávnenú platbu. Podľa záznamov poštovej brány prišla rovnaká správa do ďalších troch schránok. Nikto ju neotvoril a odstránili sme ju.
+
+4. Opatrenia
+- 14. októbra: Viktor Kožuch odstránil poznámku z profilu.
+- 19. októbra: Kristián Pokojný zablokuje na firewalle adresu 63.179.184.140.
+- Do 23. októbra: Pokojný skontroluje ostatné verejné profily. Ak v nich nájde súkromné informácie, požiada majiteľov o ich odstránenie.
+- Zodpovedná osoba priloží túto správu k svojmu záznamu o porušení z 15. októbra. Porušenie podľa neho netreba oznamovať.
+- 26. októbra (návrh): Richard Krajčík v Rakytave skontroluje splnenie opatrení.
+
+Otázky posielajte, prosím, na rkrajcik@tehlomilkyberneticka.sk.
+
+Richard Krajčík
+IT konzultant
+Tehlomil Kybernetická bezpečnosť a. s.

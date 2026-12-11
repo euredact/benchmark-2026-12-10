@@ -1,0 +1,17 @@
+Frasinelia Telemedicină SRL | 16.11.2026
+Subiect: explicații – rezultat chlamydia
+Cont: ktifan23 | karoly.tifan66@post.example
+Raport: https://online.dorelva-spital.ro/p/ktifan23
+Conexiune: MAC 30:7D:91:8E:7A:E9, IP 29.88.72.234
+
+09:12 – Károly Tifán
+„Am chlamydia? Am avut sex neprotejat cu o parteneră nouă.” Pagina nu se deschide; eroare: token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiI1NTY0NzUiLCJpYXQiOjE3NjIwMTQ5MjZ9.LxbgFViIgA6FBTVoczCT4MpVvIGu4TuIbB8IbTunGMo
+
+09:26 – Dr. Valentin Cudalb, medic rezident boli infecțioase, Spitalul Privat Dorelva SRL
+Bună ziua! Aveți infecție cu chlamydia; HIV: negativ, gonoree: negativ. Rețeta este gata; luați de azi doxiciclină 100 mg de două ori pe zi, 7 zile. Anunțați-vă partenerele recente să se trateze și evitați contactele sexuale până terminați cu toții tratamentul.
+
+09:31 – Claudia Brebenel
+Am închis sesiunea asociată tokenului din mesaj. Vă puteți reconecta cu datele faciale înregistrate. Testul (160 lei) este achitat cu cardul **** **** **** 2748; control: 23 noiembrie.
+
+Claudia Brebenel
+asistentă medicală de telemonitorizare

@@ -1,0 +1,81 @@
+IZVOZ POGOVORA IZ APLIKACIJE TEAMS
+Jasnograd Laboratoriji d.n.o., služba za pomoč uporabnikom
+Zahtevek: SD-26-3318 (omejen dostop)
+Predmet: zasebni podatki na intranetnem profilu
+Datum: ponedeljek, 12. 10. 2026
+Dostop do izvoza: samo Dijana Turkanović in Frančiška Marinčič
+
+8.07 Dijana Turkanović
+Živjo, nujno je: moj profil na intranetu vsem zaposlenim kaže zasebne podatke. Prosim, da jih čim prej skriješ. Stran: https://intranet.jasnograd-laboratoriji.si/people/dijana.turkanovic
+
+8.09 Frančiška Marinčič
+Živjo, Dijana, takoj pogledam. Povej mi samo, za katera polja gre.
+
+8.10 Dijana Turkanović
+»sindikalna zaupnica« in stik v sili »žena Nina Krajcar«. Oboje sem zaupala samo kadrovski. David Berglez me je pravkar opozoril in mi poslal posnetek zaslona.
+
+8.11 Frančiška Marinčič
+Hvala, to zadostuje. Vsebine polj ne bova več ponavljali. Je profil vezan na račun dijana.turkanovic?
+
+8.12 Dijana Turkanović
+Ja, to je moj račun.
+
+8.15 Frančiška Marinčič
+Profil sem skrila, trenutno ga ne vidi nihče. Na katero številko te lahko na hitro pokličem, ko bo urejen?
+
+8.16 Dijana Turkanović
+Na 051 741 107. Sem sicer sistemska administratorka, ampak intraneta ne urejam in teh nastavitev ne morem popraviti sama.
+
+8.18 Frančiška Marinčič
+Nič hudega, povezovalnik s kadrovskim sistemom tako ali tako vzdržujem jaz. Kot omrežna inženirka imam dostop do njegovih dnevnikov. Grem pogledat, kaj se je dogajalo ponoči.
+
+8.29 Frančiška Marinčič
+Vzrok je znan. Ob nočni posodobitvi povezovalnika se je vidnost polj s »samo kadrovska« spremenila v »vsi zaposleni«. Naslednji zagon sem ustavila, da se to ne ponovi.
+
+8.31 Dijana Turkanović
+Je to samo pri meni?
+
+8.33 Frančiška Marinčič
+Ne, spremenila se je tudi na drugih profilih. Nastavitve vidnosti obnavljam iz petkove kopije, in sicer za vse. Tvoj profil ostane skrit, dokler ne preverimo, ali je vse v redu.
+
+8.42 Frančiška Marinčič
+Obnova je končana. Zdaj potrebujem nekoga z navadnim računom, ker imam sama več pravic kot drugi.
+
+8.43 Dijana Turkanović
+Predlagam Davida. Je računovodja in na intranetu nima posebnih pravic, pa še napako je opazil prvi.
+
+8.45 Frančiška Marinčič je v pogovor dodala Davida Bergleza (brez vpogleda v prejšnja sporočila).
+
+8.46 Frančiška Marinčič
+Živjo, David. Profil sem za preizkus odprla samo računu david.berglez. Ga lahko odpreš in preveriš, ali še vidiš polji s posnetka? Prosim, ne piši, kaj je bilo v njiju.
+
+8.52 David Berglez
+Preveril z računom david.berglez. Polj ne vidim več. Izbrisal sem tudi posnetek zaslona.
+
+8.53 Frančiška Marinčič
+Odlično, hvala za pomoč! To je vse, pogovor lahko zapustiš.
+
+8.54 David Berglez je zapustil pogovor.
+
+8.58 Frančiška Marinčič
+Microsoftovo podporo sem vprašala samo, ali njihova posodobitev spremeni privzete nastavitve vidnosti. Podatkov o zaposlenih jim nisem poslala.
+
+9.10 Frančiška Marinčič
+Profil je spet objavljen. Zdaj te pokličem, da ga skupaj pogledava.
+
+9.13 Frančiška Marinčič
+Še za zapisnik: po telefonu sva potrdili, da je s profilom vse v redu.
+
+9.14 Frančiška Marinčič
+Pooblaščeni osebi za varstvo podatkov v Jasnogradu sem poslala ločeno poročilo, da lahko začne ocenjevati kršitev. V njem so časi in evidenca ogledov profila, napisala sem tudi, da gre za posebne vrste podatkov. Vsebine polj in tega pogovora nisem priložila.
+
+9.15 Dijana Turkanović
+Hvala, da si mi to razložila. Pri meni je zdaj vse urejeno. Kaj pa povezovalnik?
+
+9.16 Frančiška Marinčič
+Ostane ustavljen. Do 14. 10. bom z Microsoftovo podporo preizkusila, kako posodobitev vpliva na vidnost polj. Rezultat ti sporočim.
+
+9.17 Dijana Turkanović
+Super, hvala za vse! LP
+
+9.18 Zahtevek je zaprla Frančiška Marinčič. Stanje: rešeno.

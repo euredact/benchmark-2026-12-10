@@ -1,0 +1,25 @@
+# The sample sets in this kit. `root` points at a set folder (docs/, gold.jsonl, labels.json, scripts/score.py);
+# set BENCH_DATA_DIR to the kit's data/ folder. labels_file adds the tool mappings the harness scores with.
+
+defaults: &defaults
+  docs_dir: docs
+  gold: gold.jsonl
+  labels: labels.json
+  scorer:
+    script: scripts/score.py
+    args: ["{gold}", "{pred}", "--tool", "{tool}", "--labels", "{labels}", "--json", "{out}"]
+    output: file
+
+sets:
+  it1560:
+    <<: *defaults
+    root: ${BENCH_DATA_DIR}/it1560
+    labels_file: labels/it1560.json
+  hr1560:
+    <<: *defaults
+    root: ${BENCH_DATA_DIR}/hr1560
+    labels_file: labels/hr1560.json
+  med1560:
+    <<: *defaults
+    root: ${BENCH_DATA_DIR}/med1560
+    labels_file: labels/med1560.json

@@ -1,0 +1,43 @@
+Informatikai eszközök elfogadható használata
+
+Szabályzat száma: IB-SZ-014
+Verzió: 2.0
+Kiadva: 2026. szeptember 14.
+Hatályos: 2026. október 1-jétől
+
+1. Cél és hatály
+
+A szabályzat azt határozza meg, hogyan használhatják a Ferlinta Rendszerház Kft. informatikai eszközeit a munkavállalók és azok a vállalkozók, akik ilyen eszközzel dolgoznak; betartása mindannyiuk számára kötelező. A szabályzat hatálya azokra a laptopokra, telefonokra és tartozékokra is kiterjed, amelyek költségét az ügyfélcégekre hárítjuk tovább.
+
+2. Az eszközök használata
+
+Az eszközök munkavégzésre szolgálnak. Magáncélú böngészésre csak akkor használhatók, ha ez a munkavégzést nem zavarja, és a biztonságot nem veszélyezteti.
+
+Tilos:
+a) jóvá nem hagyott szoftvert telepíteni vagy futtatni;
+b) felhasználói fiókot vagy jelszót másnak átadni, illetve más fiókját használni;
+c) ügyféladatot saját tulajdonú eszközön tárolni.
+
+3. Védelem, elvesztés, ellenőrzés
+
+A felhasználó köteles zárolni a képernyőt, ha az eszközt felügyelet nélkül hagyja, többtényezős azonosítással bejelentkezni, és a frissítéseket haladéktalanul telepíteni. Adatot csak titkosított meghajtón tárolhat.
+
+Az eszköz elvesztését és a visszaélés gyanúját azonnal jelenteni kell az ügyfélszolgálatnak. A bejelentéssel akkor sem szabad várni, ha az eszköz később előkerülhet.
+
+A munkáltató csak a munkaviszonnyal összefüggő magatartást ellenőrizheti. Ehhez technikai eszközt csak akkor használhat, ha erről előzetesen írásban tájékoztatta az érintetteket (Mt. 11/A. §).
+
+4. Költségelszámolás az ügyfélcégekkel
+
+A felügyelt munkaállomás-csomag díja eszközönként havi 18 500 Ft + ÁFA, amelyet az ügyfélcég fizet. Ha egy ügyfélprojekthez dokkoló szükséges, azt 42 000 Ft + ÁFA listaáron az adott ügyfélcégnek számlázzuk ki.
+
+Ezek cégeknek szóló listaárak, nem a munkavállalókat terhelő díjak. A szabályzat alapján sem munkavállaló, sem más magánszemély nem kötelezhető fizetésre.
+
+5. Kivételek és szabálysértések
+
+Kivételt az információbiztonsági vezető engedélyezhet, írásban. Az engedélyben meg kell adni, melyik szabályra, milyen célból és meddig vonatkozik a kivétel. A vállalkozó a kapcsolattartóján keresztül kérhet engedélyt. Az engedély megadásáig az általános szabályt kell betartani. A szabályzat megszegését az illetékes vezető a HR bevonásával vizsgálja ki.
+
+6. Hatálybalépés és felülvizsgálat
+
+A szabályzat 2026. október 1-jén lép hatályba, és a korábbi változat helyébe lép. Felülvizsgálata évente egyszer, legközelebb 2027 szeptemberében esedékes.
+
+A szabályzat gazdája: Ferlinta Rendszerház Kft., információbiztonsági terület

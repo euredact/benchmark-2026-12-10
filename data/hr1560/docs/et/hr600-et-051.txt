@@ -1,0 +1,20 @@
+Saatja: Lauri Tammepuu <l.tammepuu@pirvetselogistika.ee>
+Saaja: Marika Kasekamp, laojuhataja <m.kasekamp@pirvetselogistika.ee>
+Kuupäev: 02.10.2026
+Teema: III kvartali puudumiste väljavõte – parandatud
+
+Tere, Marika!
+
+Vaatasin talvise vahetuste plaani jaoks tehtud väljavõtte üle. Üks rida näeb välja nii:
+
+töötaja_nr;nimi;ametikoht;puudumise_liik;periood;põhjus
+MA-87118;Krista Laasner;logistikaplaneerija;haigusleht;07.-11.09.2026, 21.-23.09.2026;seljavalu
+
+Veerg „põhjus“ on terviseandmed, mida juht vahetuste planeerimiseks ei vaja. Palun kustuta see veerg ja kõik faili koopiad, ka e-kirjadest.
+
+Juht näeb ainult puudumise liiki „töövõimetus“ ja kuupäevi, kõige muuga tegeleb personaliosakond. Parandatud väljavõte on manuses.
+
+Palun kinnita kustutamist hiljemalt 05.10.2026.
+
+Lauri Tammepuu
+personalijuht

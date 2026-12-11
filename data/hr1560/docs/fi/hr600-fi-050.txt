@@ -1,0 +1,44 @@
+EHDOTTOMASTI LUOTTAMUKSELLINEN
+Huhmasalo Asunnot Oy – sisäinen ilmoituskanava
+Alustava arvio ja tutkinnan luovutus
+
+Tapaus: IK-2026-07
+Vastaanotettu: 28.9.2026
+Vastaanottokuittaus ilmoittajalle: 1.10.2026
+Laatija: Tuomas Väkevä, palkkahallinnon asiantuntija, ilmoituskanavan käsittelijä
+Vastaanottaja: Noora Mustakallio, asianajaja, Asianajotoimisto Rokkala Oy
+Pääsy asiakirjaan: vain laatija ja ulkoinen asianajaja
+Päiväys: 5.10.2026
+
+1. Ilmoituksen tiivistelmä
+Ilmoittaja: Mari Kooskora, kiinteistönhoitaja, henkilöstönro P007452
+Ilmoituksen kohde: Hannu Hakanen, asuntopäällikkö, henkilöstönro P068656
+
+Kooskoran mukaan Hakanen on käyttänyt hänelle myönnettyä yrityksen polttoainekorttia (4486 6829 4614 0605) yksityisajoihin 14 viikonloppuna kesä–syyskuussa 2026. Lisäksi hankintajärjestelmän kautta on tilattu kolme rakennustarviketoimitusta yksityisosoitteeseen, joka ilmoittajan tietojen mukaan on Hakasen kesämökki.
+
+2. Tekniset jäljet
+Ilmoituksen kuvakaappaukset ja hankintajärjestelmän loki osoittavat, että tilaukset on tehty käyttäjätunnuksella hhakanen kannettavalta tietokoneelta, jonka sarjanumero on PFVWR448. Yhteydet tulivat IP-osoitteista 31.188.123.174 ja 200.27.21.162, ja laitteen MAC-osoite oli A4:AC:44:72:C5:D3. Osoitteet ovat toimistoverkon ulkopuolelta.
+Lisäksi hankintajärjestelmän API-avain 01e98f947a0e59b93fb08db0d8a5fe23 oli liitetty yhteiseen taulukkoon. Avaimella oli mahdollista tehdä tilauksia kirjautumatta.
+
+3. Ilmoittajan oma wikisivu
+Kooskora oli kirjoittanut huolestaan ensin omalle wikisivulleen (https://wiki.huhmasalo-asunnot.fi/~mkooskora). Sivu on piilotettu 1.10.2026 hänen henkilöllisyytensä suojaamiseksi.
+
+4. Arvio
+Soveltamisala: Asia ei kuulu ilmoittajansuojelulain (1171/2022) aineelliseen soveltamisalaan, koska esihenkilön polttoainekortin ja hankintojen yksityiskäyttö ei liity lain luettelemiin EU-oikeuden aloihin. Ilmoitus käsitellään Huhmasalon oman ilmoituskanavaohjeen mukaisesti, ja siihen sovelletaan samaa luottamuksellisuutta, vastatoimien kieltoa ja määräaikoja.
+Uskottavuus: Ilmoitus on yksityiskohtainen ja lokit tukevat sitä.
+Luonne: Epäilty kavallus tai petos, joka voi olla rikos.
+Hakaselle ei vielä kerrota ilmoituksesta näytön turvaamiseksi.
+
+5. Välittömät toimet
+– Polttoainekortti suljettu 2.10.2026.
+– API-avain mitätöity ja uusi avain annettu vain järjestelmän ylläpidolle.
+– Hankintajärjestelmän lokit 1.6.–2.10.2026 tallennettu muuttumattomaan arkistoon.
+
+6. Ilmoittajan suojelu
+Yhtiön ohjeen mukaan (ei lain nojalla) ilmoittajaan ei kohdisteta vastatoimia. Kooskoran henkilöllisyyttä ei kerrota Hakaselle eikä hänen tiimilleen.
+
+7. Luovutus
+Pyydän Noora Mustakalliota toimittamaan tutkintasuunnitelman 12.10.2026 mennessä. Palaute ilmoittajalle annetaan kolmen kuukauden kuluessa, viimeistään 28.12.2026.
+
+Tuomas Väkevä
+ilmoituskanavan käsittelijä

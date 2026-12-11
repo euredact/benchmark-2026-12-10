@@ -1,0 +1,76 @@
+# ==================================================================
+# rezervacije-pilot.yml: EDINA, ZAKLENJENA KOPIJA. NE NAMEŠČAJTE!
+# Datoteka je bila 18. 9. 2026 pomotoma v paketu za družbo
+# Vedrogora Gostinstvo d.o.o. (Vedrogora).
+# Ključ API je bil preklican 21. 9. 2026 ob 11.40. Istega dne je
+# Vedrogora paket izbrisala. Do te kopije nima dostopa.
+# Kopija je namenjena čiščenju: razvijalcem kaže, katere vrednosti
+# morajo odstraniti iz konfiguracije.
+# Dostop: razvojna ekipa in pooblaščena oseba za varstvo podatkov
+# Pripravil: Marko Kajba, produktni vodja, 22. 9. 2026
+# Kresnava Programska oprema d.d., Zidarska ulica 114,
+# 9000 Murska Sobota, marko.k@kresnavaprogramska.si
+# ==================================================================
+
+pilot:
+  name: "rezervacije-dostopni-prikaz"
+  partner: "Vedrogora Gostinstvo d.o.o."
+  owner: "Marko Kajba"
+  environment: pilot
+
+connection:
+  api:
+    # notranji strežnik API, Kresnava
+    host: "192.168.42.43"
+    port: 8443
+    tls: true
+    connect_timeout_s: 5
+    read_timeout_s: 20
+    api_key: "00a7a9a7361a434b59cc10cdf8d261bb"  # preklican 21. 9. 2026 ob 11.40
+  reservation_server:
+    # testni strežnik za rezervacije, Vedrogora
+    host: "125.8.80.206"
+    port: 443
+    tls: true
+    connect_timeout_s: 5
+    retries: 3
+
+# Resnična uporabnika aplikacije, zapisana brez imen.
+# Rojstni datum smo potrebovali za rojstnodnevni bon, polje reason
+# pa za pripravo preizkusa dostopnosti.
+pilot_users:
+  - customer_id: "ACC-4513494"
+    email: "irena.lamut@post.example"
+    birth_date: "2004-11-22"
+    last_login_ip: "179.30.237.211"
+    display: standard
+  - customer_id: "ACC-7002123"
+    email: "podpecana52@mailbox.test"
+    birth_date: "1957-02-20"
+    display: voice
+    reason: "slabovidnost"
+
+# Pravila za obrazec za registracijo, tu ni podatkov o uporabnikih.
+validation:
+  email_required: true
+  birth_date_required: false
+  customer_id_length: 11
+  phone: null
+
+# ==================================================================
+# KAJ JE TREBA POPRAVITI
+# 1. Ključ API sodi v shrambo skrivnosti. V datoteki naj bo samo
+#    sklic nanj. Stare vrednosti ne uporabljajte več.
+# 2. Zapisa ACC-4513494 in ACC-7002123 v celoti zamenjajte
+#    z izmišljenima testnima računoma, vključno z e-naslovom,
+#    rojstnim datumom in naslovom IP.
+# 3. Od podatkov o dostopnosti ohranite samo nastavitev display.
+#    Polje reason odstranite.
+#
+# ROKI
+# - pooblaščena oseba za varstvo podatkov: do 23. 9. 2026 zapiše
+#   odločitev o razkritju podatkov
+# - razvojna ekipa: do 24. 9. 2026 v glavno vejo združi
+#   očiščeno datoteko
+# - Marko Kajba, produktni vodja: 30. 9. 2026 izbriše to kopijo
+# ==================================================================

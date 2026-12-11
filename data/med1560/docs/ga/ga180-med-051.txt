@@ -1,0 +1,38 @@
+Fómhar Teileaileigheas Teo. – Seirbhís Chianmhonatóireachta
+64 Cúirt na Carraige, Listowel V31 CH88
+
+TAIFEAD FOLÁIRIMH
+Foláireamh – hipearglicéime leanúnach + bac ar an gcaidéal
+Ardaithe: 13/10/2026 03:10     Tosaíocht: Ard
+Othar: Labhaoise Nic Sheanlaoich     Úsáideoir: nicsheanlaoich00
+Tairseach: https://portal.iulgeal-ospideal.ie/p/nicsheanlaoich00
+Cúlra: diaibéiteas spleách ar inslin de bharr pembrolizumab do mheileanóma; caidéal inslin le braiteoir glúcóis
+Altra freagrach: Seanán Mac Giolla na nEach, altra cianmhonatóireachta
+
+1. Teachtaireacht chomhtháthaithe (taifead inmheánach amháin)
+POST /api/v2/alerts HTTP/1.1
+Host: ingest.fomhar-riomhshlainte.ie
+Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiIxOTUxNDAiLCJpYXQiOjE3NjM3MTE1MjZ9.mUK9ZCI79kfQIvAlH6iAwH_pRkB8cRjUEsenkU6-418
+X-Source-IP: 23.240.84.207
+{"patient_user": "nicsheanlaoich00", "pump_serial": "23237703954", "sensor_serial": "PFB9L17H",
+ "bridge_mac": "C4-3F-D9-57-EF-93", "alarm": "OCCLUSION", "alarm_time": "2026-10-13T02:55:00+01:00",
+ "glucose_mmol_l": [21.4, 22.9, 24.1, 24.8], "insulin_delivered_4h_u": 0.0}
+
+2. Na sonraí
+– Glúcós 21.4–24.8 mmol/L ó 23:00.
+– Aláram bac ar an gcaidéal ag 02:55.
+– Gan inslin seachadta le ceithre huaire.
+
+3. Gníomh an altra, 03:18
+Ghlaoigh mé ar Labhaoise. Bhí tart agus tuirse uirthi, ach gan urlacan ná pian bhoilg. Cetóin fola 1.8 mmol/L.
+Treoir: cainiúl nua; ceartú le peann inslin, 6 aonad; leachtanna gan siúcra. Athsheiceáil i gceann uair an chloig; chuig an Roinn Éigeandála má bhíonn cetóin os cionn 3 mmol/L nó urlacan.
+04:20: glúcós 16.3 mmol/L, cetóin 1.1 mmol/L; an caidéal ag seachadadh arís.
+
+4. Toradh, 05:30
+Glúcós 11.2 mmol/L, cetóin 0.4 mmol/L. Í ag mothú níos fearr.
+– Foireann diaibéitis Ospidéal Iúl Geal: iarrtar athbhreithniú ar shocruithe an chaidéil sa chlinic diaibéitis Déardaoin, 15 Deireadh Fómhair.
+– An Dr Ailill Ó Laomdha, oinceolaí (aolaomdha@iulgeal-ospideal.ie): ar an eolas faoin eachtra, i bhfianaise a cóireála le pembrolizumab.
+– Ní fhoilsítear an comhartha údaraithe ar thairseach an othair.
+
+Foláireamh dúnta: 13/10/2026 05:30
+Seanán Mac Giolla na nEach, altra cianmhonatóireachta

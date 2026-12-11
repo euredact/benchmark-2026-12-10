@@ -1,0 +1,43 @@
+Chyba: odpoveď API v2 vracia nadbytočné údaje zákazníkov a účet platiteľa
+Stav: na opravu | Prístup: obmedzený | Mostonar Softvér s. r. o.
+Nahlásil: Cyril Novotka, tester softvéru, c.novotka@mostonarsoftver.sk
+Prostredie: produkcia, modul Žatvianka Reality spol. s r. o., API v2 od 9. 11.
+Zachytené: štvrtok 12. 11. 2026, 09:34, pri kontrolnom volaní v produkcii
+
+Prvé kroky: O 10:10 sme modul vrátili na verziu 1, ktorá vracia iba očakávané polia. Zatiaľ nevieme, či modul dostával nadbytočné údaje. Zodpovedná osoba to preverí v logoch volaní od 9. 11., ktoré spolu s týmto záznamom dostala o 10:20, a posúdi dôsledky.
+
+VOLANIE
+GET /v2/customers (len na čítanie, krátkodobý prihlasovací token neuvádzame)
+Verzia 2 posiela modulu aj hlavičku s účtom platiteľa, ktorú modul na nič nepotrebuje (číslo účtu zalomilo úzke okno terminálu):
+X-Tenant-Account: SK46 1100 0000
+0033 2412 8469
+
+ODPOVEĎ
+[
+ {"customer_id": "U53472882",
+  "email": "nvadovic92@inbox.example",
+  "rodne_cislo": "660415/1455",
+  "last_login_ip": "202.24.123.168",
+  "scheduling_note": "Je pravoslávny, Vianoce slávi 7. januára. V ten deň nechce obhliadku."},
+ {"customer_id": "U87953367",
+  "email": "vlckovas@webmail.test",
+  "rodne_cislo": "835707/2383",
+  "last_login_ip": "173.23.105.21",
+  "scheduling_note": null}
+]
+
+OČAKÁVANÁ SCHÉMA (vzorové hodnoty)
+{"customer_id": "U00000000",
+ "email": "meno.priezvisko@example.com",
+ "blocked_dates": ["2027-01-01"]}
+
+Komentár (Novotka): Polia rodne_cislo, scheduling_note a last_login_ip treba odstrániť a pole blocked_dates doplniť, chýba pri oboch zákazníkoch. Modul potrebuje dátum, nie náboženský dôvod. Rodné číslo na rezerváciu netreba vôbec.
+
+ĎALŠIE ZISTENIE: kľúč v konfigurácii úložiska modulu
+aws_secret_access_key = Ya9WPNWCG/vp+Wh0tRWZWkxgThGGj+gmVXr7aDiI
+Celý ho uvádzame iba raz, na vyhľadanie všetkých kópií v repozitári a starších buildoch. Volanie GET /v2/customers sa týmto kľúčom nepodpisuje a nedá sa ním ani zopakovať. Správca cloudu kľúč 12. 11. o 10:30 zneplatnil. Modul už načítava nový kľúč z vaultu (neuvádzame ho).
+
+ĎALŠÍ POSTUP
+– Do 13. 11. vývojári odstránia tri nadbytočné polia aj hlavičku X-Tenant-Account, doplnia blocked_dates a vymažú všetky kópie zneplatneného kľúča.
+– Dňa 16. 11. Novotka zopakuje volanie v produkcii s novým tokenom a osobitne overí prístup k úložisku. Dovtedy modul ostáva na verzii 1.
+– Zodpovedná osoba bezodkladne posúdi možné sprístupnenie údajov. Uložené rodné čísla, poznámku aj zachytenú odpoveď vymažeme až vtedy, keď potvrdí, že ich na posúdenie netreba.

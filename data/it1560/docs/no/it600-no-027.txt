@@ -1,0 +1,23 @@
+SAK 2026-11-4471 | Midlertidig lokal admin for leverandørtekniker – PC i kundeservice
+Kollvik Advokatfirma AS, Sandnes · Servicedesk
+
+Innmelder: Žygimantas Kudirka, kundeservicemedarbeider
+Ansattnr. (som oppgitt): EMP- 0552 34 → normalisert: EMP-055234
+Bruker: kudirkaz
+
+Beskrivelse (innmelder):
+Ny klient for telefonkø skal installeres på PC-en min. Teknikeren fra leverandøren trenger lokal admin i to dager.
+
+Behandling:
+- Opprettet konto ext-indrebok for Kjetil Indrebø (leverandørtekniker).
+- Kontoen er lagt i lokal administratorgruppe kun på PC-en til kudirkaz, gyldig 17.–18.11.2026.
+- Godkjenning: rolle Kontorsjef i godkjenningsflyten, 16.11.2026 kl. 13:50.
+- Behandlet av Lars Hollekim (hollekiml, EMP-095041).
+
+Utløp: Medlemskapet fjernes automatisk 18.11.2026 kl. 17:00, og ext-indrebok deaktiveres samtidig.
+
+Tilgang satt opp 16.11 kl. 14:10, aktiv fra 17.11 kl. 00:00, utløper automatisk 18.11 kl. 17:00.
+Status: På vent til utløp.
+
+Mvh
+Lars Hollekim, servicedeskmedarbeider

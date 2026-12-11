@@ -1,0 +1,36 @@
+MEABHRÁN – FAOI RÚN
+
+Chuig: Foireann bhainistíochta, Nascphointe Bia Teo. (seachas na hainmnithe)
+Ó: Aonghus Mac Briartaigh, Riarthóir Acmhainní Daonna agus Párolla
+Dáta: 22 Deireadh Fómhair 2026
+Ábhar: Ainmniúcháin – ceannairí líonraí fostaithe 2026
+
+1. Cúlra
+Tá dhá líonra fostaithe á mbunú againn i mbliana: líonra LGBT+ agus líonra don Lucht Siúil agus do mhionlaigh eitneacha. D'iarramar ar an bhfoireann ceannairí a ainmniú tríd an bhfoirm ar líne, atá ar fáil freisin ar an gciosc sa cheaintín. Tháinig dhá ainmniúchán isteach roimh an spriocdháta, 16 Deireadh Fómhair. Thug an bheirt a gcead go roinnfí a ráitis leis an bhfoireann bhainistíochta, agus is chuige sin amháin atá siad sa mheabhrán seo.
+
+2. Na hainmnithe
+Máirtín Mac Bhaitéir (P648136), meicneoir cothabhála ar urlár na monarchan. D'ainmnigh sé é féin don líonra LGBT+. Scríobh sé gur fear aerach é agus gur mhaith leis tacú le baill foirne níos óige. Seoladh an fhoirm ón gciosc sa cheaintín.
+
+Ráichéal Uí Iarnáin (P144280), bainisteoir táirgthe. D'ainmnigh comhghleacaithe í don líonra don Lucht Siúil agus do mhionlaigh eitneacha, agus ghlac sí leis. Scríobh sí gur Mincéir í agus gur tógadh i gCill Chainnigh í. Seoladh a freagra óna ríomhaire oifige.
+
+3. Sonraí gléis
+Logálann an ciosc seoladh IP agus seoladh MAC gach foirme ar chúiseanna slándála. Níl siad ag teastáil chun cinneadh a dhéanamh, mar sin níl siad ach san iarscríbhinn AD thíos. Scriosfar sonraí na ngléasanna nuair a bheidh an cinneadh déanta.
+
+4. Oiliúint
+Má fhaomhtar iad, rachaidh an bheirt ar chúrsa ceannaireachta seachtrach ar 19 agus 20 Samhain. Teastaíonn dáta breithe gach rannpháirtí ón soláthraí chun iad a chlárú. Níl siad ach san iarscríbhinn AD, agus is chuige sin amháin a thabharfar dó iad.
+
+5. Am
+Gheobhaidh gach ceannaire dhá uair an chloig in aghaidh na míosa d'am íoctha le haghaidh obair an líonra. Socrófar an t-am sin le bainisteoir gach duine acu.
+
+6. Iarratas ar chinneadh
+Iarrtar ar an bhfoireann bhainistíochta an bheirt cheannairí a fhaomhadh ag an gcruinniú ar 29 Deireadh Fómhair. Ós ainmní í Ráichéal, ní bhfaighidh sí an meabhrán seo agus ní bheidh sí páirteach sa chinneadh. Inseoidh mé do Mháirtín agus do Ráichéal faoin gcinneadh faoi 30 Deireadh Fómhair, agus scriosfaidh mé sonraí na ngléasanna an lá céanna. Ná scaipigí an meabhrán seo níos faide, le bhur dtoil: is faisnéis phearsanta íogair atá ann faoi ghnéaschlaonadh duine amháin agus faoi bhunús eitneach duine eile.
+
+Aonghus Mac Briartaigh
+Riarthóir Acmhainní Daonna agus Párolla
+Nascphointe Bia Teo. · 72 Bóthar an tSrutháin, Kilkenny R95 APTW
+
+Iarscríbhinn AD – easpórtáil ón HRIS (16/10/2026). Don fhillteán srianta amháin: baintear den mheabhrán í sula scaiptear é.
+
+ainmniú;dáta_seolta;ainm;uimhir_fostaí;dáta_breithe;ról;líonra;cineál;ráiteas;foinse;seoladh_IP;seoladh_MAC
+N-01;14/10/2026 12:37;Máirtín Mac Bhaitéir;P648136;18/07/1998;meicneoir cothabhála;LGBT+;féinainmniú;"Is fear aerach mé agus ba mhaith liom go mbraithfeadh an fhoireann óg sábháilte ar urlár na monarchan.";ciosc ceaintín;10.72.231.196;38-FA-FE-8D-24-13
+N-02;15/10/2026 09:12;Ráichéal Uí Iarnáin;P144280;23/01/1965;bainisteoir táirgthe;An Lucht Siúil agus mionlaigh eitneacha;ainmnithe ag comhghleacaithe, glactha;"Glacaim leis go fonnmhar. Is Mincéir mé agus tógadh i gCill Chainnigh mé.";ríomhaire oifige;172.21.99.79;

@@ -1,0 +1,49 @@
+Frá: Svala Friðbjarnardóttir <fridbjarnardottir.svala@thromhugbunadarlausnir.is>
+Til: vefthjonusta@bauti-prentsmidja.is
+Dags.: þriðjudagur 27. október 2026
+Efni: Webhook-villa: undirskrift hafnað – og viðkvæmir sérreitir (beiðni ÞJ-58213)
+
+Góðan dag,
+
+Takk fyrir beiðnina vegna webhook-atburða sem móttakarinn hjá Bauta prentsmiðju hafnar. Við fórum yfir atburðina frá 26. október og fundum tvennt: villu í undirskriftarprófun og sérreiti sem eiga ekki heima í webhookum. Hér eru tveir atburðanna, styttir:
+
+{
+  "event": "subscription.payment_succeeded",
+  "customer": {
+    "id": "ACC-2093661",
+    "name": "Sæþór Finnsson",
+    "email": "finnssons@post.example",
+    "dob": "2003-06-17"
+  },
+  "custom_fields": { "aðild": "Ásatrúarfélagið" },
+  "source_ip": "41.118.219.57"
+}
+
+{
+  "event": "subscription.created",
+  "customer": {
+    "id": "ACC-6554925",
+    "name": "Iðunn Ketilsdóttir",
+    "email": "ketilsdottiri56@mailbox.test",
+    "dob": "1996-10-05"
+  },
+  "custom_fields": { "uppruni": "íslenskur og víetnamskur" },
+  "source_ip": "41.118.219.57"
+}
+
+Báðir koma frá sendiþjóni okkar og eru rétt undirritaðir.
+
+Af hverju undirskriftinni er hafnað
+Í stillingunum sem voru límdar inn í beiðnina stendur WEBHOOK_SECRET=sol1880$x. Þeim lykli var skipt út 1. október, svo móttakarinn reiknar undirskriftina með röngum lykli. Þar sem lykillinn hefur nú birst í beiðninni höfum við líka afturkallað hann endanlega. Gildandi lykil sendum við aldrei í tölvupósti: sæktu hann í stjórnborð áskriftarkerfisins (Stillingar > Webhooks) og geymdu hann í lyklageymslunni ykkar. Móttakarinn þarf að sannreyna undirskriftarhausinn á hverjum atburði.
+
+Sérreitir sem eiga ekki að fara með
+Skráningarformin ykkar senda sérreiti með atburðunum. Í fyrri atburðinum sést að Sæþór er félagi í Ásatrúarfélaginu, því spurt er um aðild vegna félagsverðs á blaðinu sem þið prentið fyrir félagið. Í þeim síðari er svar Iðunnar úr valfrjálsri lesendakönnun um uppruna. Þetta eru viðkvæmar persónuupplýsingar sem eiga ekki að berast lengra en nauðsyn krefur.
+
+Við mælum með að þið takið sérreitina úr webhook-atburðum og geymið þá aðeins í áskriftarkerfinu. Stjórnandi aðgangsins ákveður í stillingum hvaða reitir fylgja atburðum. Fæðingardagur má fylgja áfram, því hann ræður aldurstengdum afslætti.
+
+Láttu mig vita þegar þið hafið uppfært, þá sendum við hafnaða atburði aftur.
+
+Kær kveðja,
+Svala Friðbjarnardóttir
+sérfræðingur í tækniþjónustu
+Þröm hugbúnaðarlausnir ehf. | Háteigsvegur 2, 600 Akureyri | kt. 531199-6779

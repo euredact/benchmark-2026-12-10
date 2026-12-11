@@ -1,0 +1,47 @@
+Jarvena Sistemas S.L.
+Delegación de Protección de Datos
+Paseo de San Isidro, 124, 5.º A, 46006 València
+
+D.ª Dolores Mareque Oitabén
+Cliente ACC-8226900
+
+València, 22 de octubre de 2026
+Entrega: área segura de cliente
+
+Asunto: respuesta a su solicitud de acceso del 1 de octubre (art. 15 del RGPD)
+
+Estimada Sra. Mareque:
+
+Verificada su identidad, le facilitamos la información solicitada.
+
+1. Comprobación de identidad
+- 28/09: cambió el correo de su cuenta a dolores.mareque@webmail.test.
+- 01/10: presentó la solicitud desde su cuenta. El cambio reciente nos planteó dudas razonables (art. 12.6).
+- 02/10: le pedimos que firmara con certificado o se identificara por videollamada.
+- 05/10: comprobamos su firma; el nombre y el DNI coincidían con los de la cuenta. No pedimos ni recibimos copias.
+
+2. Datos de su cuenta
+Dato | Contenido | Finalidad
+Nombre | Dolores Mareque Oitabén | cuenta y facturas
+N.º de cliente | ACC-8226900 | cuenta
+DNI | 10081770L | facturas
+Dirección | Calle de la Almazara, 1, 7.º B, 18013 Granada | facturas
+Nacimiento | 11/07/1988 | mayoría de edad
+Correo | dolores.mareque@webmail.test | inicio de sesión
+
+Factura del 1 de agosto: plan anual de viajes, 19,95 €; planificación de rutas, 85,00 €; IVA, 22,04 €; total, 126,99 €. El ferri lo pagó aparte.
+
+3. Viaje de agosto
+Guardó su pasaporte, XHA088958, para los datos de pasajeros, y la matrícula 9167 FWR, para la plaza del coche. La naviera de la reserva adjunta recibió ambos datos. Siguen en su perfil, donde puede borrarlos. Adjuntamos el mensaje del 8 de julio en el que Alberto Pampín Esmorís, product owner (alberto.p@jarvena-sistemas.es), le explicó cómo cambiar de coche antes de reservar.
+
+4. Nota de soporte
+En mayo de 2026, un agente anotó: «investigada por presunta estafa». No consta su origen. No se usó en decisiones ni se comunicó a terceros. Tiene derecho a conocerla, pero el artículo 10 de la LOPDGDD no nos permitía conservarla. Está bloqueada, sin acceso para soporte, y se destruirá al vencer el plazo legal.
+
+5. Conservación y derechos
+Conservamos los datos de la cuenta mientras esté abierta; los del viaje, hasta que los borre; y las facturas, seis años. Cuando proceda, puede pedir su rectificación, supresión, limitación o portabilidad, u oponerse al tratamiento.
+
+Con esta respuesta y la exportación adjunta atendemos su solicitud dentro de plazo. Puede contestarnos desde el área de cliente o reclamar ante la AEPD.
+
+Atentamente,
+Delegación de Protección de Datos
+Jarvena Sistemas S.L.

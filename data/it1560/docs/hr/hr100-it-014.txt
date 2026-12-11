@@ -1,0 +1,53 @@
+DIO A – za upravu i informatiku (ograničen pristup)
+
+NALAZ REVIZIJE POVLAŠTENIH RAČUNA
+Naručitelj: Lovorina energetika d.o.o.
+Revizor: Jutarnik IT sigurnost d.o.o.
+Datum: 5. 11. 2026.
+
+Od 26. do 30. 10. 2026. provjerili smo 11 računa na poslužitelju baza podataka 10.60.218.238. Ukupna ocjena rizika: visoka.
+
+Nalaz 1: zajednička lozinka
+U administratorskoj skripti na poslužitelju 10.60.218.238 ostala je lozinka Proljece#1917. Administratori su je koristili i u testnom i u produkcijskom sustavu. Navodimo je kako bi informatika mogla pronaći preostale kopije. Promijenjena je 29. 10. 2026. u 14:10 i stara više ne vrijedi.
+
+Nalaz 2: prevelika prava
+Račun bkucic koristi Božica Kučić, financijska direktorica. Imao je administratorska prava nad bazom, a njoj trebaju samo izvještaji. Prava su ostala iz završenog projekta. Tea Marelić, administratorica baza podataka, uklonila ih je 30. 10. 2026. Njezin administratorski račun tmarelic opravdan je.
+
+Preporuke
+- odvojeni administratorski računi i trezor za lozinke
+- provjera prava svakog tromjesečja
+- uklanjanje polja „Dodatna provjera” iz obrasca za pristup; informatika ne otvara ranije unose.
+
+Rokovi
+10. 11. 2026. – informatika uklanja polje
+20. 11. 2026. – Marelić uvodi odvojene račune i trezor
+26. 11. 2026. – kontrolna provjera
+
+Milka Stojsavljević
+digitalna forenzičarka
+Jutarnik IT sigurnost d.o.o.
+m.stojsavljevic@jutarnikit.hr
+
+
+DIO B – samo za upravu i službenika za zaštitu podataka
+Zasebna datoteka; nitko u informatici je ne dobiva
+
+Lovorina energetika d.o.o., 5. 11. 2026.
+
+Od uprave tražimo odluku o brisanju jednog unosa i prestanku provjera opisanih u nastavku.
+
+Nalaz 3: podatak o osuđivanosti
+U polju „Dodatna provjera” obrasca za pristup iz 2025. za Teu Marelić piše: „potvrda dostavljena: nije osuđivana”. Sporno je i to što je potvrda zatražena i to što je podatak „nije osuđivana” spremljen. Pozivamo se na Zakon o pravnim posljedicama osude, kaznenoj evidenciji i rehabilitaciji (čl. 14). Iznimka za redoviti rad s djecom ne vrijedi jer administratorica baza podataka nema takav kontakt. Za spremanje podatka nismo našli pravnu osnovu.
+
+Unos briše voditelj ureda uprave. U brisanju ne sudjeluju ni Marelić ni njezini kolege.
+
+Rokovi
+9. 11. 2026. – mišljenje službenika za zaštitu podataka
+10. 11. 2026. – odluka uprave o brisanju
+12. 11. 2026. – voditelj ureda uprave upravi potvrđuje brisanje
+
+O ishodu se Tea Marelić obavještava osobno.
+
+Milka Stojsavljević
+digitalna forenzičarka
+Jutarnik IT sigurnost d.o.o.

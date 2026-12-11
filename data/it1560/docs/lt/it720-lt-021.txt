@@ -1,0 +1,42 @@
+AB „Klėtvena kelionės“
+Tulpių g. 55-31, LT-76268 Šiauliai
+
+NAMŲ DARBO VIETOMS IŠDUOTOS ĮRANGOS SĄRAŠAS
+2026-10-29 duomenimis
+
+1 DALIS
+Skirta IT pagalbos tarnybai ir vadovams, pasirašantiems už išduotą įrangą.
+Sąrašą tvarko Lijana Tubutienė, personalo partnerė, lijanatubutiene@kletvenakeliones.lt.
+
+2026-10-30 yra įrangos grąžinimo diena. Prieš ją tiksliname, kas kokį įrenginį turi, kada jį grąžins ir ką toliau turi padaryti pagalbos tarnyba.
+
+Darbuotojas | Darbuotojo Nr. | Įrenginys | Serijos Nr. | MAC adresas | Paskutinis VPN adresas | Grąžinti iki | Būsena
+Lijana Tubutienė | EMP-689517 | nešiojamasis kompiuteris | 5CG0119BQO | 2C-9E-74-ED-D1-B1 | 192.168.130.82 | 2026-12-18 | patikrinta
+Vaclovas Pupeikis | EMP-248154 | planšetė | S799NM009577 | AC-98-C1-73-22-BF | 172.17.204.72 | 2026-10-30 | atneš 10.00 val.
+Petras Žymantas | EMP-857100 | planšetė | S705RJ633759 | neužfiksuotas | 192.168.234.228 | 2026-11-13 | grąžinimas pratęstas iki 2026-11-13
+
+VPN adresas sąraše reikalingas tik tam, kad matytume, ar įrenginys dar naudojamas. Darbuotojo darbo laikas ar buvimo vieta pagal jį netikrinami.
+
+Ką daro pagalbos tarnyba
+1. 2026-10-30 iš Vaclovo Pupeikio priima planšetę S799NM009577 ir patikrina, ar jos serijos numeris ir MAC adresas sutampa su nurodytais sąraše.
+2. Kai bus grąžinta planšetė S705RJ633759, įrašo trūkstamą MAC adresą.
+3. Iš kiekvieno grąžinto įrenginio ištrina duomenis.
+4. Sąrašą atnaujina kitą darbo dieną. Po spalio 30 d. tai bus 2026-11-03, pirmoji darbo diena po savaitgalio ir šventės.
+
+Po spalio 30 d. negrąžinti liks du įrenginiai: Lijanos Tubutienės ir Petro Žymanto.
+
+----------------------------------------
+
+2 DALIS. RIBOTA PRIEIGA
+Vadovams skirtoje kopijoje šios dalies nėra. Ją mato tik Lijana Tubutienė ir pagalbos tarnybos darbuotojas, kuris perkelia planšetės paėmimą.
+
+Prašau atšaukti 2026-10-30 numatytą planšetės paėmimą iš Petro Žymanto (EMP-857100) namų. Jis turi nedarbingumo pažymėjimą iki 2026-11-06. Daugiau informacijos paėmimui perkelti nereikia, todėl priežastis čia nenurodoma.
+
+- Dėl planšetės su Petru nesusisiekite iki 2026-11-09, kad netrukdytumėte jam nedarbingumo laikotarpiu.
+- Naujas paėmimas numatytas 2026-11-13.
+- Vadovams praneškite tik naują datą.
+
+2026-11-13 patikrinsiu, ar planšetė paimta, ir ištrinsiu šią pastabą.
+
+Lijana Tubutienė
+personalo partnerė

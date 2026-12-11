@@ -1,0 +1,25 @@
+Minn: gialanze.dorianne@rizzustampar.mt
+Lil: jaccarini.glenn@rizzustampar.mt
+Data: 24 ta' Settembru 2026
+Suġġett: Reċertifikazzjoni tal-aċċess Q3 — tim tal-maħżen
+
+Hi Glenn,
+
+bħala maniġer tal-maħżen, jeħtieġ tikkonferma l-aċċess tat-tim tiegħek sat-30 ta' Settembru.
+
+| Login | Nru | Aċċess |
+|---|---|---|
+| gjaccarini | P481050 | sistema tal-istokk (approvazzjoni) |
+| gjaccarini | P481050 | drive kondiviż \\maħżen |
+| gjaccarini | P481050 | mudell tal-vini tal-pala fuq il-qarrej tal-maħżen tal-karta |
+| mcoppini | – | sistema tal-istokk (qari) |
+| rtumulak | – | sistema tal-istokk (qari u kitba) |
+
+Il-mudell tiegħek jibqa' biss jekk għadek tidħol fil-maħżen tal-karta.
+
+Wieġeb "nżomm" jew "neħħi" għal kull linja. Id-drittijiet li ma jiġux ikkonfermati jitneħħew awtomatikament fl-1 ta' Ottubru.
+
+Grazzi,
+Dorianne Gialanze
+Cloud Architect, Rizzu Stampar Ltd
+P542154 · dgialanze

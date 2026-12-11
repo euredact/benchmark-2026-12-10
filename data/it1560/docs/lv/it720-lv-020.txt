@@ -1,0 +1,49 @@
+SIA Pumpuraine Kokapstrāde
+Biškopju iela 63, Liepāja, LV-3405
+
+KONTROLSARAKSTS: DARBA ATTIECĪBU IZBEIGŠANA PĒC DARBINIECES UZTEIKUMA
+Pēdējā darba dienā jāslēdz piekļuve, jāpieņem ierīces un jāsāk reģistrācijas atcelšana pie piegādātājiem. Katru izdarīto soli atzīmē.
+
+Darbiniece: Solomija Mirošņičenko, datortīklu inženiere
+Darbinieka numurs: P550323
+Uzteikums iesniegts: 2026. gada 30. septembrī
+Pēdējā darba diena: piektdiena, 2026. gada 30. oktobris
+Par izpildi atbild: Brigita Brasla, IT atbalsta speciāliste, tiešais tālrunis +371 634 54590
+Saņēmēji: HR, Dzintars Maldups, Solomija Mirošņičenko
+
+1. Konti
+
+[ ] Plkst. 16.00 slēgt darba pastkasti solomija.mirosnicenko@pumpuraine-kokapstrade.lv un atņemt tiesības piekļūt tīklam.
+[ ] Pastkastē ieslēgt automātisko atbildi, kas darbosies līdz 30. novembrim. Tajā norādīt tikai biroja kopējo kontaktinformāciju.
+[ ] Noslēguma dokumentus HR sūta uz privāto e-pastu mirosnicenko.solomija@webmail.test. Ja rodas sarežģījumi, zvana uz 20 383 617. Citiem mērķiem šos kontaktus neizmanto.
+
+2. Arodbiedrības pastkaste
+
+Solomija Mirošņičenko ir arodbiedrības uzticības persona, tāpēc arodbiedrības pastkasti kārtojam atsevišķi.
+[ ] Pastkasti ar visu saturu, to nelasot, nodot arodbiedrības izraudzītajam pēctecim.
+[ ] Līdz nodošanai pastkasti neatver ne IT, ne Mirošņičenko vadītājs. To nepievieno nevienam citam kontam, un vēstules no tās nepārsūta.
+[ ] Nodošanas brīdī pieteikšanās datus iestata pats pēctecis, Brasla tos neredz.
+
+3. Ierīces
+
+[ ] Datoru MacBook C02RFGD2A26W, ko lietoja Mirošņičenko, pieņemt un izdzēst visus tā datus.
+[ ] Maršrutētāju konfigurācijas nodot Brigitai Braslai. Brasla pārbauda, vai faili atveras un nav bojāti.
+
+4. Reģistrācija pie piegādātājiem
+
+Abiem piegādātājiem raksta Dzintars Maldups, iepirkumu speciālists. Katram nosūta tikai to numuru, kas vajadzīgs, lai atrastu ierakstu:
+[ ] datu centram: no apmeklētāju saraksta izņemt Solomiju Mirošņičenko, pase LV8593920;
+[ ] autonomas uzņēmumam: no autovadītāju saraksta izņemt Solomiju Mirošņičenko, vadītāja apliecība AT165952.
+
+Abi apstiprinājumi jāsaņem līdz 2026. gada 4. novembrim.
+Datu centrs apstiprināja: ________
+Autonomas uzņēmums apstiprināja: ________
+Apstiprinājumus pievienoja: Dz. Maldups ____________
+
+5. Noslēgums
+
+30.10.2026. plkst. 16.15 Brigita Brasla apstiprina, ka konti ir slēgti: ____________
+Kontrolsarakstu pabeidz, kad pievienoti abi piegādātāju apstiprinājumi.
+
+Darbiniece: S. Mirošņičenko ____________
+Par izpildi atbildīgā: B. Brasla ____________

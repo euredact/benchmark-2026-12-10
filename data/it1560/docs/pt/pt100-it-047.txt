@@ -1,0 +1,49 @@
+FATURA FT S/2026/18 - INTERVENÇÃO DE EMERGÊNCIA
+16 de outubro de 2026
+
+Emitente
+Yolanda Vemba Ndongala - Salgueirela Consultoria Informática
+consultora de redes independente
+NIF 100723608
+Rua do Tomilho, 122, 8.º Dto., 2900-778 Setúbal
+yolanda@salgueirelaconsultoria.pt
+
+Cliente
+Azemira Viagens Lda.
+NIF 571682456
+Rua da Murta, 99, 1.º B, 4810-673 Guimarães
+
+Encomenda de emergência EM-2026-09, aprovada por Daniela Goulart Pederneiras na noite de quinta-feira, 8 de outubro. Às 21h40, a avaria de um switch central tinha deixado sem rede os sistemas de reservas de Guimarães.
+
+Registo do serviço
+09/10 - Instalação do switch de substituição; reservas repostas
+10/10 e 11/10 - Reposição das ligações de rede
+12/10 - Teste da comutação automática em caso de falha
+13/10 - Ajuste da monitorização
+14/10 - Entrega aceite por Daniela Goulart Pederneiras, responsável pela segurança da informação
+
+Extrato do procedimento de emergência da Azemira, que explica a encomenda e a entrega:
+«o responsável pela aprovação autoriza a intervenção»
+«os administradores confirmam a reposição antes da entrega»
+
+Valores
+6 dias × 420,00 €: 2.520,00 €
+IVA (23 %): 579,60 €
+Total da fatura: 3.099,60 €
+Foi aplicado o preço diário normal, sem acréscimo pelo fim de semana.
+
+Pagamento
+Transferência até 30 de outubro de 2026 (14 dias), com a referência FT S/2026/18
+Titular: Yolanda Vemba Ndongala
+IBAN: PT50 0007 9452 1796 5593 8979 4
+
+Prevenção de fraude: a conta de Yolanda Ndongala não mudou. Na ficha de fornecedor da Azemira, aparece como PT50 **** **** **** **** 8979 4. Antes de pagar, a Azemira deve confirmar que corresponde ao IBAN acima.
+
+O recibo é emitido após o pagamento. Qualquer questão sobre a retenção na fonte de IRS será esclarecida entre Yolanda Ndongala e a contabilidade da Azemira antes do pagamento.
+
+Dúvidas: yolanda@salgueirelaconsultoria.pt
+
+Total a pagar até 30 de outubro de 2026, para o IBAN completo acima: 3.099,60 €
+
+Yolanda Vemba Ndongala
+consultora de redes independente

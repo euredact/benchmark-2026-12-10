@@ -1,0 +1,41 @@
+Snehomil Správa bytov spol. s r. o.
+Škovránčia 115, 080 01 Prešov
+Dochádzkový spis s obmedzeným prístupom
+
+KONTROLA DOCHÁDZKY ZA SEPTEMBER 2026
+
+Zamestnankyňa: Magdaléna Rovenská, referentka nájomného, osobné číslo EMP-336202
+Pre: Zuzana Paulovičová, vedúca správy bytov, a Magdaléna Rovenská
+Dátum: 14. 10. 2026
+
+Pri mesačnej kontrole sme našli tri rozdiely medzi výkazom práce a záznamami systémov. Jeden je skutočný, dva sa vysvetlili. Rovenská sa k nim vyjadrila 13. októbra.
+
+Deň | Výkaz | Systém | Výsledok
+8. 9. | príchod 8:00 | terminál 8:47 | chýba 47 minút
+16. 9. | 8:01 – 16:30 | pripojenie 8:01 – 16:30 | bez opravy
+24. 9. | odchod 16:30 | terminál 15:55 | 35 minút uznaných
+
+1. Príchod 8. septembra
+Brána parkoviska zaznamenala vozidlo KN 888RF o 8:41. Terminál o 8:47 rozpoznal uloženú šablónu odtlačku prsta, ktorá patrí Rovenskej. Podľa jej vyjadrenia zapísala 8:00 zo zvyku. Chýbajúcich 47 minút teda neodpracovala.
+
+2. Práca z domu 16. septembra
+Práca z domu bola dohodnutá, preto v termináli záznam nie je. Používateľka mrovenska19 bola od 8:01 do 16:30 pripojená z prideleného notebooku:
+- sériové číslo: SN-3890-FHEQ
+- IP adresa: 10.176.56.55
+- MAC adresa: fc14.b77a.0ba4 (zhoduje sa s evidenciou zariadení)
+Záznam o pripojení súhlasí s výkazom.
+
+3. Odchod 24. septembra
+Terminál zaznamenal odchod o 15:55, vo výkaze je 16:30. Zuzana Paulovičová potvrdila, že Rovenská bola do 16:30 u nájomcu. Týchto 35 minút sa počíta ako odpracovaný čas.
+
+4. Rozsah kontroly a výsledok
+Použil som iba záznamy z týchto troch dní a z terminálu len časy. Šablóna odtlačku prsta sa nekopírovala. Opravuje sa len príchod 8. septembra z 8:00 na 8:47. Vec neriešime ako porušenie pracovnej disciplíny.
+
+5. Ďalší postup
+- Zuzana Paulovičová schváli opravený výkaz do 16. 10. 2026.
+- Ľudovít Zsákovics potom vymaže výpis záznamov vyhotovený na túto kontrolu.
+- Magdaléna Rovenská si 47 minút nadpracuje do 30. 10. 2026.
+
+Ľudovít Zsákovics
+personálny manažér
+zsakovics.ludovit@snehomilsprava.sk

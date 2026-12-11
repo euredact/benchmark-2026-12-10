@@ -1,0 +1,36 @@
+Ärende 8812 – 422 Unprocessable Entity på PUT /v2/customers
+Svar till: Alvvall Advokatbyrå AB, integrationsansvarig utvecklare · 2026-09-29
+
+Hej!
+
+Sedan 2026-09-28 avvisas era anrop. Här är ett avvisat anrop från vår API-logg:
+
+{
+  "received": "2026-09-29T07:14:02Z",
+  "source_ip": "149.170.249.108",
+  "body": {
+    "customer_id": "BG-815049",
+    "name": "Lisa Jarlsson",
+    "email": "ljarlsson@mailbox.test",
+    "env": {
+      "AWS_REGION": "eu-north-1",
+      "AWS_SECRET_ACCESS_KEY": "4HXxZrjA5LcjPtLlHN4hzBKykwqcWRUxsO8fdiAZ"
+    }
+  },
+  "error": {"status": 422, "unknown_fields": ["env"]}
+}
+
+Orsak: ert synkjobb serialiserar hela sin konfiguration tillsammans med kundposten, och schemat avvisar "env" som okänt fält. Vi behöver aldrig AWS-nycklar, vårt API autentiseras med er API-token i headern.
+
+Det här behöver ni göra:
+1. Rätta serialiseringen så att bara kundfälten skickas.
+2. Rotera AWS-nyckeln i ert eget AWS-konto.
+3. Skicka om anropen.
+
+Jag har maskat nyckeln i vår interna logg, men kopian i det här ärendet innehåller den tills ni bekräftat rotationen. Bekräfta gärna rotationen i dag och skicka om senast 2026-09-30.
+
+Status: Väntar på kund
+
+Vänliga hälsningar,
+Hanna Björnsson, customer success manager
+Varmvall Software AB

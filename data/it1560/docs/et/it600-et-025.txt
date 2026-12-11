@@ -1,0 +1,52 @@
+LISA nr 3 HALLATUD VÕRGUTEENUSE LEPINGULE V20240117 – pikendamine 01.01.2027–31.12.2028
+
+Projekt, 09.11.2026
+
+Pooled
+
+Teenuse osutaja: Kelsajärve Võrgulahendused AS, registrikood 16600788, KMKR EE104004850, aadress Ankru põik 47-20, 51003 Tartu (edaspidi Teenuse osutaja)
+
+Tellija: Ehariste Meedia OÜ, registrikood 16652101, KMKR EE101846943, aadress Liimi tn 28, 71008 Viljandi (edaspidi Tellija)
+
+Pooled on sõlminud hallatud võrguteenuse lepingu V20240117 (edaspidi Leping), mis kehtib kuni 31.12.2026. Läbirääkimiste tulemusel lepivad pooled kokku järgmises.
+
+1. Lepingu pikendamine
+1.1 Lepingut pikendatakse 24 kuuks, ajavahemikuks 01.01.2027–31.12.2028.
+
+2. Teenuse muudatused
+2.1 Teenuse osutaja tagab Tellija võrguseadmete ööpäevaringse seire oma võrguoperatsioonide keskuses (NOC) 24/7.
+2.2 Teenustaseme tingimused:
+- P1 (teenus katkenud, mõjutab kogu kontorit): reageerimine 1 tunni jooksul, töö kuni taastamiseni;
+- P2 (osaline häire): reageerimine 4 tunni jooksul tööajal;
+- P3 (päring või plaaniline muudatus): reageerimine järgmisel tööpäeval.
+2.3 Teenuse kuutasu on alates 01.01.2027 1 450 € + käibemaks. Arveldus toimub kord kuus Lepingus sätestatud korras.
+
+3. Kontaktisikud
+
+| Pool | Nimi | Ametikoht | Roll | E-post |
+|---|---|---|---|---|
+| Tellija | Liina Laasik | müügijuht | teenuse omanik | liina.l@eharistemeedia.ee |
+| Tellija | Hannes Hallmägi | jurist | lepingulised küsimused | hannes.h@eharistemeedia.ee |
+| Teenuse osutaja | Serhii Trofõmtšuk | NOC-insener | tehniline kontakt | trofomtsuk.serhii@kelsajarve-vorgulahendused.ee |
+
+3.1 Kontaktisiku muutumisest teatab pool teisele poolele kirjalikku taasesitamist võimaldavas vormis 5 tööpäeva jooksul.
+
+4. Hinna indekseerimine
+4.1 Teenuse osutajal on õigus muuta kuutasu üks kord kalendriaastas, alates 01.01.2028, Statistikaameti avaldatud tarbijahinnaindeksi aastase muutuse võrra, kuid mitte rohkem kui 5 %.
+4.2 Hinnamuutusest teatatakse Tellijale vähemalt 60 päeva ette.
+
+5. Lõpetamine
+5.1 Kumbki pool võib Lepingu korraliselt üles öelda, teatades sellest vähemalt 3 kuud ette.
+5.2 Kui Teenuse osutaja rikub P1 teenustaset kolmel korral kuue järjestikuse kuu jooksul, võib Tellija Lepingu erakorraliselt üles öelda 30-päevase etteteatamisega.
+
+6. Muud tingimused
+6.1 Lepingu ja selle lisade muud tingimused, sh isikuandmete töötlemise lisa, jäävad muutmata.
+6.2 Lisa jõustub hilisema digitaalallkirja andmise kuupäeval.
+
+Allkirjad (digitaalselt allkirjastatud, .asice)
+
+Kelsajärve Võrgulahendused AS
+juhatuse liige
+
+Ehariste Meedia OÜ
+juhatuse liige

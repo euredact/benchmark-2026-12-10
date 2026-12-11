@@ -1,0 +1,57 @@
+Skalnava správa IT s.r.o.
+
+Organizační schéma oddělení IT provozu a pravidla zastupování
+Platí od pondělí 2. listopadu 2026
+
+Týmy Dohled a Servis se spojují do jednoho oddělení a toto schéma nahrazuje schéma z března. Uvádí, kdo vede jednotlivé části oddělení, kdo koho zastupuje a jak se s kým spojit.
+
+STRUKTURA
+
+Oldřich Souhrada, vedoucí IT provozu
+ └─ Alena Jandíková, koordinátorka služeb
+     ├─ Dohled: Hana Zubíková, operátorka dohledového centra
+     └─ Servis: Bohumil Srnec, servisní technik
+
+Oddělení vede Oldřich Souhrada. Alena Jandíková je jeho podřízená a zároveň ho zastupuje. Oběma se dovoláte přes ústřednu, přímé linky ani e-maily u nich neuvádíme.
+
+KONTAKTY
+
+Dohled – Hana Zubíková
+Linka: +420 460 749 656
+Mobil: 777 705 011
+E-mail: zubikova.hana@skalnava-sprava.cz
+
+Servis – Bohumil Srnec
+Linka: +420 462 386 314
+Mobil: 725 267 671
+E-mail: srnec.bohumil@skalnava-sprava.cz
+
+ZASTUPOVÁNÍ
+
+Když někdo chybí, obraťte se na jeho zástupce z tabulky.
+
+| Kdo chybí | Kdo zastupuje | Co zastupující dělá |
+|---|---|---|
+| Oldřich Souhrada, vedoucí IT provozu | Alena Jandíková, koordinátorka služeb | vede oddělení |
+| Alena Jandíková, koordinátorka služeb | Oldřich Souhrada, vedoucí IT provozu | přiděluje výjezdy a potvrzuje zastupování v kalendáři |
+| Bohumil Srnec, servisní technik | Hana Zubíková, operátorka dohledového centra | přijímá a předává servisní požadavky; výjezdy přiděluje Alena Jandíková |
+| Hana Zubíková, operátorka dohledového centra | Bohumil Srnec, servisní technik | sleduje upozornění z dohledu; když vypadne některá služba, zavolá vedoucímu IT provozu |
+
+Pokud je předem známo, že někdo bude chybět déle než jeden den, Alena Jandíková potvrdí zastupování ve sdíleném kalendáři. Důvod nepřítomnosti se do kalendáře nepíše.
+
+EXTERNÍ PODPORA
+
+Požadavek na podporu zakládá ten, kdo má právě službu, vždy v portálu dodavatele:
+- Cisco – síťové prvky
+- Veeam – zálohovací software
+
+Kontaktní osoby dodavatelů ve schématu nejsou.
+
+CO BUDE DÁL
+
+- Do 2. listopadu aktualizuje sdílený kalendář Alena Jandíková.
+- Chyby ve schématu hlaste do pátku 6. listopadu kanceláři IT provozu.
+- Schéma znovu projdeme v pondělí 1. února 2027.
+
+Vydala kancelář IT provozu 30. října 2026.
+Schválil: Oldřich Souhrada, vedoucí IT provozu

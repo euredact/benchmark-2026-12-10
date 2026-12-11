@@ -1,0 +1,56 @@
+1. DIO – PRIMJERAK ZA RAČUNOVODSTVO
+
+Vizualizacija eRačuna 61/1/1 – hitna intervencija INC0045127
+Račun je izvorni XML razmijenjen preko pristupnih točaka; u njemu su i oznake KPD. Tehnički prilog nije dio ovog primjerka.
+
+Izdavatelj
+Predivar web studio, obrt, vl. Vojislav Svilar
+Put vinograda 99, 35000 Slavonski Brod
+PDV ID broj: HR95827554268
+vojislav@predivar-web.hr
+
+Kupac
+Grivika laboratoriji d.o.o.
+Ulica smokava 32, 44000 Sisak
+OIB: 14218347650
+Kontakt: Mia Krznarić, IT tehničarka, mkrznaric@grivika-laboratoriji.hr
+
+Datum računa: 29. 10. 2026.
+Razdoblje rada: 22. – 27. 10. 2026.
+
+Potvrda o izvršenom radu: Mia Krznarić potvrdila je 27. 10. 2026. u 16:00 da je odrađeno šest dana intervencije, od 22. do 27. listopada, i da veza radi.
+
+Opis | Količina | Cijena | Iznos
+Hitna intervencija, od četvrtka do utorka | 6 dana | 320,00 € | 1.920,00 €
+Dolazak u Sisak 22. 10. | 1 | 45,00 € | 45,00 €
+
+Osnovica: 1.965,00 €
+PDV 25 %: 491,25 €
+Ukupno za plaćanje: 2.456,25 €
+Obračunano prema dogovorenim uvjetima za hitne intervencije. Dodatak za rad vikendom nije ugovoren.
+
+Rok plaćanja: 6. 11. 2026.
+Način plaćanja: transakcijski račun
+IBAN: HR5523400098521897282
+U opisu plaćanja navedite broj računa 61/1/1.
+Pitanja o računu: vojislav@predivar-web.hr
+
+Račun izdao:
+Vojislav Svilar, samostalni mrežni konzultant
+
+--- zasebna datoteka, ograničen pristup ---
+
+2. DIO – Tehnički prilog uz INC0045127 – dokaz završenog popravka
+Samo za: Miju Krznarić
+
+Kvar: u četvrtak 22. 10. 2026. ažuriranje v7.4.11-2878 zaustavilo je VPN na vatrozidu. Svilar je vratio inačicu v7.4.9-2819 i pratio vezu dok se nije ustalila.
+
+Završna provjera, 27. 10. 2026. u 15:30:
+– U konfiguraciji očitanoj s vatrozida 172.29.103.135 upisana je vraćena inačica.
+– Prema VPN zapisniku pristupnika 137.68.21.38 veza od 26. 10. u 15:00 radi bez prekida.
+– Predložak proizvođača kao primjere navodi 192.0.2.10 i 198.51.100.0/24. Ni jedne od tih vrijednosti nema u aktivnim pravilima, što znači da u njima nije ostalo ništa iz predloška.
+
+Provjera je zatvorena 27. 10. 2026. Prilog se čuva u ograničenom spisu incidenta, odvojeno od računa.
+
+Potvrđujem rezultate očitanja konfiguracije i VPN zapisnika:
+Mia Krznarić, IT tehničarka

@@ -1,0 +1,56 @@
+TICHET INC-30417 – Cont blocat repetat după schimbarea parolei
+
+Deschis: 2 noiembrie 2026, 08:35
+Solicitant: Răzvan Bârlădeanu, operator service desk, Cumpenia Textil SRL
+E-mail: barladeanu.razvan@cumpeniatextil.ro | utilizator: rbarladeanu42 | laptop: PF409RYT
+Alocat către: Marinela Podeanu, inginer NOC, Busuina IT Services SRL
+E-mail: podeanu.marinela@busuina-it.ro
+Solicitare: identificarea cauzei și restabilirea accesului
+
+--- 2 noiembrie, 08:42 | un coleg de la service desk ---
+Preluat telefonic de la Răzvan Bârlădeanu:
+Și-a schimbat parola la 08:10, iar la 08:20 contul s-a blocat prima dată. De atunci, după fiecare deblocare, se blochează din nou, din zece în zece minute: exact la 08:30, apoi la 08:40. A încercat o singură dată să intre cu recunoașterea facială pe PF409RYT, dar a fost refuzat: datele de conectare nu mai erau actuale. Până își recapătă accesul, trec eu în tichet tot ce ne transmite.
+
+--- 2 noiembrie, 09:15 | marinela.podeanu ---
+Extras din jurnalul controlerului de domeniu, sursa PF409RYT, prag de blocare: 5
+
+09:10:01 rbarladeanu42 parolă greșită 1/5
+09:10:02 rbarladeanu42 parolă greșită 2/5
+09:10:03 rbarladeanu42 parolă greșită 3/5
+09:10:05 rbarladeanu42 parolă greșită 4/5
+09:10:06 rbarladeanu42 parolă greșită 5/5
+09:10:06 rbarladeanu42 cont blocat
+
+Toate cele cinci încercări s-au făcut cu parola veche, de pe laptop. Aceeași serie apare și la 09:00, după deblocarea anterioară. Din VPN sau de pe telefon nu vine nicio încercare. Nici clientul de e-mail nu e de vină: la 09:10 era închis.
+
+--- 2 noiembrie, 10:05 | marinela.podeanu ---
+Am găsit cauza: un job vechi de sincronizare WebDAV pentru pagina lui Răzvan, https://home.cumpeniatextil.ro/~rbarladeanu42. Rulează din zece în zece minute și încearcă de fiecare dată parola veche de șase ori la rând. A cincea încercare atinge pragul și blochează contul.
+Am șters parola salvată în job și am deblocat contul. Răzvan mi-a confirmat la telefon că pagina se deschide cu parola nouă.
+
+--- 2 noiembrie, 11:05 | marinela.podeanu ---
+Nicio blocare între 10:05 și verificarea de la 11:05. Răzvan, de acum poți scrie direct în tichet.
+
+--- 2 noiembrie, 11:20 | rbarladeanu42 ---
+Mulțumesc, contul merge, dar tot nu pot intra cu recunoașterea facială.
+
+--- 2 noiembrie, 11:40 | marinela.podeanu ---
+Asta e altă problemă. Recunoașterea facială folosește un program suplimentar, de la alt producător. Programul păstrează o copie proprie a parolei, alături de șablonul tău facial înregistrat. După ce te recunoaște, trimite parola veche, dar o singură dată la fiecare încercare. Nu de aici veneau blocările. Ca să actualizăm parola în program, ar trebui să-ți înregistrezi din nou fața.
+
+--- 2 noiembrie, 12:05 | rbarladeanu42 ---
+Nu vreau să-mi înregistrez din nou fața. Aș prefera PIN-ul standard al dispozitivului. Nu depinde de acel program, iar până acum nu mi-am setat unul.
+Îl rog pe Iurie Hapenciuc, consilier juridic (hapenciuc.iurie@cumpeniatextil.ro), să-mi spună dacă pot refuza o nouă înregistrare.
+
+--- 3 noiembrie, 09:10 | ihapenciuc83 ---
+Da, poți refuza. Recunoașterea facială este opțională, iar PIN-ul o înlocuiește complet. Refuzul nu te dezavantajează în niciun fel.
+
+--- 3 noiembrie, 09:30 | marinela.podeanu ---
+Cu acordul lui Răzvan, am șters șablonul lui facial și parola salvată de program, apoi am dezinstalat programul de pe PF409RYT. L-am ajutat să activeze PIN-ul standard. Și l-a ales singur și nu apare în tichet.
+
+--- 3 noiembrie, 10:00 | rbarladeanu42 ---
+Confirm: de ieri, de la 10:05, adică de aproape 24 de ore, contul nu s-a mai blocat.
+
+REZOLVARE – 3 noiembrie 2026, 10:00
+Cauza blocărilor: parola veche salvată în jobul de sincronizare; a fost ștearsă.
+Recunoașterea facială: înlocuită cu PIN-ul standard, la alegerea utilizatorului.
+De făcut până la 6 noiembrie: Marinela Podeanu, inginer NOC, adaugă în lista de verificare pentru schimbarea parolei joburile de sincronizare și programele de autentificare care își păstrează propria parolă.
+Tichetul se închide automat la 10 noiembrie.

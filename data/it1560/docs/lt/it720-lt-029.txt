@@ -1,0 +1,41 @@
+AB „Kregžvena IT paslaugos“
+Sėjėjų g. 62-42, LT-09123 Vilnius
+
+PAKEITIMO PRAŠYMAS
+38 pašto dėžučių perkėlimas į debesiją
+
+Klientas: UAB „Uosmara baldai“, Perkūno g. 31, LT-89180 Mažeikiai
+Prašymo data: 2026-10-15
+Darbų laikas: nuo 2026-10-23 20.00 val. iki 2026-10-25 18.00 val.
+Rizika: vidutinė
+Prašo: Kazys Padervinskas, klientų vadybininkas, padervinskas.kazys@kregzvena-it.lt
+Tvirtina: Inga Škadauskaitė, sistemų administratorė, i.skadauskaite@uosmara-baldai.lt
+Kopija: Giedrei Čekavičienei ir Barbarai Kamenskai
+
+Ko prašome
+Leisti per savaitgalį perkelti pašto dėžutes iš kliento serverio į debesiją ir padaryti išimtį skeneriui, nes jis nepalaiko naujo prisijungimo būdo.
+
+Bandomasis perkėlimas, 2026-10-13
+Perkėlėme dvi dėžutes. Paštas, kalendorius ir bendri aplankai veikė abiejose darbo vietose.
+- Giedrė Čekavičienė, biuro administratorė, 10.247.100.130
+- Barbara Kamenska, pirkimų specialistė, 10.204.222.32
+
+Išimtis skeneriui
+Skeneris (MAC 789f.a8b4.0621, adresas 10.93.108.220) laiškus siųs per vidinį pašto perdavimo serverį ir tik įmonės domeno gavėjams. 25 prievadas atveriamas vien adresui 10.93.108.220, iš kitų tinklo įrenginių juo siųsti laiškų nebus galima. Kitiems naudotojams ir įrenginiams galioja naujas prisijungimo būdas.
+
+Darbų eiga
+1. Penktadienio vakarą paskutinį kartą sinchronizuojamos dėžutės.
+2. Šeštadienį 9.00 val. pakeičiami MX įrašai.
+3. Iki 14.00 val. abi bandomojo perkėlimo dalyvės išbando paštą, kalendorių ir bendrus aplankus, o mūsų komanda patikrina, ar skeneris išsiunčia laišką.
+4. Senasis serveris neišjungiamas, bet iki 2026-11-13 jame esantį paštą bus galima tik skaityti.
+
+Grįžimas prie senosios sistemos
+Grįžtama, jei neveikia daugiau kaip 5 % dėžučių arba jei 2026-10-24 16.00 val. skeneris dar nesiunčia laiškų. Tada atkuriami ankstesni MX įrašai, o į debesiją jau atėję nauji laiškai nukopijuojami į senąjį serverį, kad nė vienas neprapultų. Sprendžia Inga Škadauskaitė.
+
+Patvirtinimai ir rezultatas
+2026-10-16 prašymą patvirtina Inga Škadauskaitė, sistemų administratorė.
+2026-10-24 testų rezultatus patvirtina Giedrė Čekavičienė ir Barbara Kamenska.
+2026-10-26 10.00 val. perkėlimo rezultatą visiems atsiunčia Kazys Padervinskas.
+
+Kazys Padervinskas
+klientų vadybininkas

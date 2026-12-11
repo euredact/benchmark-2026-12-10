@@ -1,0 +1,45 @@
+Od: Júlia Kekelyová <julia.k@slnkobreh-zdravotna.sk>
+Komu: Zuzana Kucháriková
+Dátum: pondelok 9. 11. 2026, 15:10
+Predmet: Odovzdanie: nepatričná poznámka v karte Dariny Sopóciovej
+
+Ahoj Zuzana,
+
+poznámka je už zo systému HR vymazaná, ale jej kópia je stále na stránke Dany Pelikánovej. Od zajtra prípad preberáš ty. Hlavné je, aby zmizla aj kópia.
+
+Čo sa stalo
+Fyzioterapeutka Darina Sopóciová si 2. 11. všimla vo svojej karte poznámku „aktívna členka opozičnej strany“. Zapísala ju tam manažérka kliniky Dana Pelikánová po ich súkromnom rozhovore. To, že je Darina členkou opozičnej strany, nemá s jej prácou nič spoločné a zamestnávateľ takéto údaje nesmie zbierať. Poznámku som 4. 11. vymazala.
+
+Karta po oprave (výpis z 9. 11.):
+
+{
+  "meno": "Darina Sopóciová",
+  "pozicia": "fyzioterapeutka",
+  "login": "dsopociova8",
+  "pracovny_email": "darina.s@slnkobreh-zdravotna.sk",
+  "sukromny_email": "d***@post.example",
+  "mobil": "0949 *** 622",
+  "poznamka": null
+}
+
+Čo ešte treba vyriešiť
+Kópia poznámky o jej členstve v opozičnej strane je tu: https://sites.slnkobreh-zdravotna.sk/~dpelikanova46. Dana mi 6. 11. sľúbila, že ju vymaže, ale zatiaľ to nepotvrdila. Zodpovedná osoba o prípade vie.
+
+Ako ich kontaktovať
+- Darina: volaj jej iba na pevnú linku do práce, +421 2 951 25004. Nechce, aby sme jej o tom písali e-maily.
+- Dana: píš jej na pracovný e-mail dana.p@slnkobreh-zdravotna.sk.
+
+Termíny pre teba
+- 10. 11. skontroluj stránku.
+- Do 12. 11. si od Dany vyžiadaj písomné potvrdenie, že kópiu vymazala.
+- Do 13. 11. 2026 zavolaj Darine a povedz jej, ako to dopadlo. Potom môžeš prípad uzavrieť.
+
+Prechádzam na iný projekt, ale ak budeš niečo potrebovať, do 20. 11. sa ma pokojne pýtaj.
+
+Ďakujem
+
+Júlia
+
+Júlia Kekelyová
+referentka miezd a personalistiky
+Slnkobreh Zdravotná starostlivosť s. r. o.

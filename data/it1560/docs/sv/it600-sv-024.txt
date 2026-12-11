@@ -1,0 +1,46 @@
+Analys: smishing med falsk paketavisering – Pelvvika Redovisning, ärende V20260915
+Skarvsala Cybersäkerhet AB · 2026-09-17
+Författare: Salah Mamlouk, IT-forensiker
+Till: IT-kontakt och ledning, Pelvvika Redovisning AB
+
+1. Bakgrund
+Den 15 september fick Karl Askdahl ett SMS på sin jobbtelefon som påstod att ett paket från PostNord väntade på en tullavgift på 29 kr. Han öppnade länken och angav sina kortuppgifter och båda sina e-postadresser. Eva Lagdahl fick samma SMS men rapporterade det till IT i stället.
+
+2. Tidslinje (2026-09-15)
+13.41  SMS levereras till Karl
+13.44  länken öppnas
+13.46  kortuppgifter skickas i formuläret
+14.20  Karl anmäler till IT
+14.35  kortet spärras av Karls bank
+
+3. Nätfiskesidan
+Domänen registrerades 2026-09-14, dagen före utskicket, och sidan låg på en publik adress, 111.36.209.130. Kittet hämtade Karls personliga sida på Pelvvikas webbserver, https://home.pelvvikaredovisning.se/~karl.askdahl, och visade hans namn och foto på sidan för att den skulle se personlig ut. Webbserverns logg visar hämtningen från samma adress 13.43.
+
+4. Uppgifter som angavs
+- Privat Visakort **** **** **** 0358 med giltighetstid och CVC (nu spärrat)
+- Jobbmejl k.askdahl@pelvvikaredovisning.se
+- Privat mejl karla42@post.example
+Inget lösenord efterfrågades, men vi bytte ändå lösenordet till jobbkontot eftersom mejladressen nu kan användas i riktade försök.
+
+5. Telefonen
+Enligt MDM nådde telefonen sidan från mobilnätets adress 80.42.70.200. Ingen app installerades och inga profiler lades till; en full MDM-kontroll av enheten visade inget skadligt.
+
+6. Åtgärder
+- Kortet spärrat 14.35 av banken på Karls begäran.
+- Lösenordet till jobbkontot återställt 14.50, alla sessioner avslutade.
+- Begäran om nedtagning skickad till webbhotellet 15.10.
+- Karl gör en polisanmälan om bedrägeriförsöket.
+
+7. Fler mottagare
+Eva Lagdahls rapport visar att samma SMS gick till flera anställda. Vi har inte sett fler klick.
+
+8. Rekommendationer
+| Åtgärd | Ansvarig |
+| SMS-filtrering för jobbtelefoner via operatören | IT-kontakten |
+| Varning till alla anställda om falska paketaviseringar | ledningen |
+| Ta bort personliga sidor från den publika webben | IT-kontakten |
+
+Ärendet stängs när Karl har skickat referensnumret från polisanmälan.
+
+Salah Mamlouk
+IT-forensiker, Skarvsala Cybersäkerhet AB

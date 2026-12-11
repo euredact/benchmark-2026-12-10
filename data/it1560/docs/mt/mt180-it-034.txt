@@ -1,0 +1,58 @@
+TIĠDID TAL-KUNTRATT TAS-SERVIZZI ĠESTITI — CORRADINO STAMPAR LTD
+Kuntratt Nru CTR-418027 (jiġġedded CTR-302651)
+Data: 26 ta' Novembru 2026
+
+1. Il-partijiet
+1.1 Kajjikk Servizzi IT Ltd, 42 Triq il-Lewża, ix-Xewkija XWK 6270, numru tal-VAT MT50763153, Reg. No. C 24439 (hawn iżjed 'il quddiem imsejħa "Kajjikk"); u
+1.2 Corradino Stampar Ltd, 12 Triq il-Fortizza, ix-Xagħra XRA 7133, numru tal-VAT MT11543733, Reg. No. C 17221 (hawn iżjed 'il quddiem imsejjaħ "il-Klijent").
+Il-partijiet jaqblu li jġeddu l-kuntratt tas-servizzi ġestiti li jiskadi fil-31 ta' Diċembru 2026, bil-bidliet imniżżla hawn taħt. Il-bqija tal-kuntratt oriġinali jibqa' kif inhu.
+
+2. Iż-żmien
+It-tiġdid jibda fl-1 ta' Jannar 2027 u jintemm fil-31 ta' Diċembru 2028.
+
+3. Is-siti koperti
+(a) L-uffiċċju: 12-il workstation, is-server tal-fajls u l-printers tal-uffiċċju.
+(b) Il-print floor: erba' workstations tal-prepress u s-server tar-RIP.
+(c) Il-kamra tat-taħriġ: tmien PCs li jużawhom l-apprentisti tal-istampar tal-MCAST waqt il-placement tagħhom għand il-Klijent. Kajjikk terġa' tinstalla t-tmien PCs minn image nadif fil-bidu ta' kull placement u tħassar il-kontijiet tal-apprentisti meta jispiċċa.
+
+4. Is-servizzi
+4.1 Helpdesk mit-Tnejn sal-Ġimgħa, mit-08:00 sas-17:00, bit-telefon, bl-email jew mill-portal. Għal ħsara li twaqqaf il-print floor, Kajjikk tirrispondi fi żmien siegħa.
+4.2 Żjara fuq il-post kull nhar ta' Tlieta minn Ivana Cefai, teknika fuq il-post ta' Kajjikk. Sal-lum iż-żjarat kienu nhar ta' Ħamis. Jekk Ivana Cefai ma tkunx tista' tiġi, Kajjikk tibgħat tekniku ieħor u tavża lill-Klijent mill-inqas jum qabel.
+4.3 Patching tal-Windows u tal-applikazzjonijiet darba fix-xahar, barra mill-ħinijiet tal-istampar.
+4.4 Backup ta' kuljum tas-server tal-fajls u tal-Microsoft 365, b'test ta' rkupru kull tliet xhur.
+
+5. Appoġġ għal screen reader (klawżola ġdida)
+5.1 Il-workstation UFF-02 fl-uffiċċju jużaha utent wieħed li jaħdem bl-għajnuna ta' screen reader, permezz ta' aġġustament approvat mill-HR tal-Klijent.
+5.2 Kajjikk tittestja s-screen reader ta' UFF-02 ma' kull release ġdid tal-Windows qabel ma tinstallah fuq dik il-workstation, u tiżgura li l-aġġornamenti tax-xahar ma jfixklux is-settings tiegħu.
+5.3 L-isem tal-utent jgħaddih il-Klijent lis-service desk ta' Kajjikk separatament. Ma jitniżżilx f'dan il-kuntratt, fil-biljetti jew fil-lista tal-assi, u Kajjikk ma tirċievi l-ebda informazzjoni medika.
+
+6. Kuntatti
+| Isem | Kariga | Email | Għal xiex |
+|---|---|---|---|
+| Sara Pappalardo | Amministratriċi tas-Sistemi | sara.p@corradinostampar.mt | kuntatt tekniku tal-Klijent |
+| Ninu Pisani | Amministratur tal-Uffiċċju | ninu.p@corradinostampar.mt | fatturi u skeda taż-żjarat |
+| Ivana Cefai | Teknika fuq il-Post | icefai@kajjikk-servizzi.mt | żjarat tat-Tlieta |
+| Rita Asciak | Account Manager | — | il-kuntratt |
+
+7. Tariffi
+7.1 Tariffa fissa ta' €1,850.00 fix-xahar, mingħajr VAT, għas-servizzi kollha tal-klawżoli 4 u 5.
+7.2 Żjarat barra mit-Tlieta: €65.00 is-siegħa, mingħajr VAT.
+7.3 L-installazzjoni mill-ġdid tal-kamra tat-taħriġ hi inkluża fit-tariffa fissa.
+7.4 Kajjikk toħroġ fattura kull xahar u l-Klijent iħallasha fi żmien 30 jum.
+
+8. Krediti tas-SLA
+Jekk ir-rispons għal ħsara fuq il-print floor jaqbeż is-siegħa aktar minn darbtejn fl-istess xahar, il-Klijent jieħu kreditu ta' 5 % fuq it-tariffa fissa ta' dak ix-xahar, sa massimu ta' 15 %.
+
+9. Protezzjoni tad-data
+Kajjikk tipproċessa d-data personali tal-impjegati u tal-apprentisti biss biex tagħti dawn is-servizzi, skont il-ftehim tal-ipproċessar tad-data fl-Anness B, li jibqa' fis-seħħ mingħajr tibdil.
+
+10. Firem
+Il-partijiet jiffirmaw sat-18 ta' Diċembru 2026. It-tiġdid jidħol fis-seħħ fl-1 ta' Jannar 2027.
+
+Għal Kajjikk Servizzi IT Ltd
+Rita Asciak, Account Manager
+Firma: ______________ Data: __________
+
+Għal Corradino Stampar Ltd
+Isem: ______________, Direttur
+Firma: ______________ Data: __________

@@ -1,0 +1,47 @@
+Kelvera Telemedicina Kft.
+3525 Miskolc, Vadrózsa utca 19.
+
+Címzett: dr. Osztrogonácz Irén urológus
+Zöldlomb Városi Kórház, Kecskemét
+irenosztrogonacz@zoldlomb-korhaz.hu
+
+CPAP-HASZNÁLATI JELENTÉS
+Pánczél Petra (62 éves), 2026. 09. 01. – 09. 30., 30 éjszaka
+
+Tisztelt Doktornő!
+
+A készülékhasználat elfogadható, de még nem rendszeres; a CPAP-kezelés hatásos, folytatását javasoljuk.
+Diagnózis: súlyos obstruktív alvási apnoe (kivizsgálás oka: nocturia); terápia 09. 01-jétől.
+
+1. Használat és hatás
+Mutató | Eredmény
+Használat | 30-ból 26 éjszaka
+Átlag a használt éjszakákon | 4,6 óra
+Legalább 4 óra | 19 éjszaka (az összes éjszaka 63%-a)
+AHI a kezelés előtt | 34/óra
+AHI a kezelés alatt | 3,8/óra
+Maszkszivárgás | csekély
+
+Kérdésére: a beteg 10. 01-jei közlése szerint éjszakánként 4 helyett 2 alkalommal kel fel vizelni. A használatot leginkább a szájszárazság nehezíti, ezért a fűtött párásítót egy fokozattal feljebb állítottuk.
+
+Részletes éjszakai adatok a beteg oldalán: https://online.zoldlomb-korhaz.hu/p/panczel64
+
+2. Adathiány
+A HL49-65344 gyári számú készülék (hálózati modul: 00:6b:f7:12:10:72) 09. 15–17-én rögzítette az adatokat, de nem töltötte fel. Hegedűs Antal ügyfélszolgálati munkatárs 09. 18-án újra párosította, és a tárolt adatok beérkeztek. Az utolsó feltöltés a panczel64 felhasználónévvel, a beteg otthoni hálózatából (79.2.149.75) történt.
+
+3. Kérés a kórházhoz
+Az alábbi feltöltési tokent 09. 18-án visszavontuk, de importbeállításaikban még szerepel. Az adatok az új tokennel rendben átkerülnek, de a régi miatt minden importnál hibaüzenet jelenik meg. Kérjük, az informatikai részleg 10. 07-ig, szerdáig törölje a régit. Ezt a pontot klinikai adatok nélkül, csak nekik továbbítsa:
+eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiI0NTQzMTkiLCJpYXQiOjE3NjIxMTIyNDJ9.EtUj8rf0vvRyU-jGXww6tpoAuFChacesQh1YNC3LMV8
+
+4. Következő lépések
+- 10. 15., csütörtök: felhívom Pánczél Petrát.
+- 11. 02., hétfő: következő jelentés.
+- A nocturia további kezeléséről az urológiai kontrollvizsgálaton Ön dönt.
+
+Miskolc, 2026. október 2.
+
+Tisztelettel:
+Révész Magdolna
+távfelügyeleti szakápoló
+Kelvera Telemedicina Kft.
+revesz.magdolna@kelvera-egeszseg.hu

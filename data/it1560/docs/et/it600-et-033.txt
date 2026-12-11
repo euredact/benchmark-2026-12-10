@@ -1,0 +1,47 @@
+status.hiirandsoftware.ee
+
+Teenuse katkestus 07.10.2026 09.10–11.50 – lahendatud
+
+Staatus: Lahendatud
+Mõjutatud teenused: arveldusteenus (veebirakendus, API, e-arve saatmine)
+Kestus: 2 h 40 min
+
+Uuendus 07.10.2026 kell 12.20 – Lahendatud
+Teenus on alates kell 11.50 taas täielikult kättesaadav. Katkestuse ajal kogunenud e-arvete järjekord on töödeldud ja kõik arved, mis katkestuse ajal jäid saatmata, on kell 12.15 seisuga saadetud. Kui mõni Teie arve on endiselt olekus „Ootel“, palume selle uuesti saata või võtta ühendust klienditoega.
+
+Uuendus 07.10.2026 kell 11.05 – Taastamisel
+Põhjus on leitud. Viime andmebaasi käsitsi varuserverile ja kontrollime andmete terviklikkust enne teenuse avamist.
+
+Uuendus 07.10.2026 kell 09.25 – Uurimisel
+Arveldusteenus ei ole kättesaadav. Arvete koostamine ja saatmine ei tööta. Uurime põhjust koos majutuspartneriga.
+
+Mis juhtus
+07.10 kell 09.10 tekkis Hiirand Software OÜ andmebaasi põhiserveris riistvaraline viga salvestusseadmes. Automaatne üleminek (failover) varuserverile käivitus, kuid jäi pooleli: varuserver jäi ootama replikatsiooni kinnitust, mida vigane põhiserver enam ei saatnud. Selle aja jooksul ei saanud rakendus kumbagi serverit kirjutamiseks kasutada.
+
+Kasutajatele tähendas see, et:
+- veebirakendusse sai sisse logida, kuid arveid ei saanud salvestada ega saata;
+- API päringud tagastasid vea 503;
+- e-arved jäid järjekorda ja saadeti välja pärast taastamist.
+
+Andmeid ei läinud kaduma. Kõik enne kella 09.10 salvestatud arved on alles, ja kontrollisime pärast taastamist, et varuserveri andmed vastavad viimasele kinnitatud seisule. Tegemist ei olnud turvaintsidendiga.
+
+Põhjus
+Üleminekuskripti ajapiirang oli seadistatud liiga pikaks ja skript ei käsitlenud olukorda, kus põhiserver jääb vastamata, kuid ei lülitu ka täielikult välja. Majutuspartner Pilverand Hosting OÜ vahetas vigase salvestusseadme kell 10.40.
+
+SLA hüvitis
+Ärilepingute (Business ja Pro pakett) klientidele kehtib teenustaseme leping, mille järgi on kuu kättesaadavus vähemalt 99,9 %. Selle katkestusega jäi oktoobri kättesaadavus alla lubatud taseme, seega:
+- Business ja Pro paketi kliendid saavad hüvitisena 10 % oktoobri kuutasust. Näiteks Pro paketi hinnakirja järgi 49 €/kuu tähendab see 4,90 € krediiti.
+- Krediit arvestatakse automaatselt novembri arvele, eraldi taotlust esitama ei pea.
+- Tasuta paketi kasutajatele SLA hüvitis ei kehti.
+
+Mida teeme edasi
+- Muudame ülemineku loogikat nii, et varuserver võtab rolli üle kindla ajapiirangu järel ka siis, kui põhiserver ei vasta.
+- Lisame eraldi seire olukorrale, kus replikatsioon on peatunud.
+- Harjutame üleminekut kord kuus testkeskkonnas ja kord kvartalis toodangus plaanilise hooldusakna ajal.
+- Avaldame täpsema intsidendijärgse aruande sellel lehel hiljemalt 14.10.2026.
+
+Vabandame katkestuse pärast ja täname kannatlikkuse eest.
+
+Küsimuste korral: klienditugi, tugi@hiirandsoftware.ee, tööpäeviti 9.00–17.00.
+
+Hiirand Software OÜ

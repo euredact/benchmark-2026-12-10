@@ -1,0 +1,39 @@
+Presidio Ospedaliero di Valfioria – U.O. Ginecologia
+CONSEGNA SBAR, cambio turno delle 21:00
+20/10/2026, ore 20:45
+
+S – SITUAZIONE
+Sospetto ileo paralitico postoperatorio, da osservare stanotte.
+Paziente: Graziella Colnaghi, ID paziente PAT-1047044.
+Dal pomeriggio ha l'addome disteso. Riferisce nausea; ha avuto un episodio di vomito alle 17:30. Alvo chiuso ai gas. Con il suo consenso è stata informata la sorella, Martina Colnaghi (328 6245021).
+
+B – CONTESTO
+Nessuna allergia nota. Isterectomia totale laparoscopica per fibromi uterini il 19/10, senza complicanze. Oggi prima giornata postoperatoria.
+È di religione ebraica e segue una dieta kosher. Alla ripresa dell'alimentazione la cucina dovrà fornirle i pasti kosher sigillati, non la dieta leggera standard.
+
+A – VALUTAZIONE (ore 18:30)
+Vista dalla dott.ssa Lidiia Panchuk, ginecologa, matr. EMP-172118, che ha lasciato le indicazioni sotto, e dalla dott.ssa Rosanna Bonadei, chirurga, matr. EMP-520973.
+• Addome disteso ma trattabile, nessun segno di peritonismo, peristalsi torpida
+• Dolore 4/10, PA 118/72, FC 92, TC 37,2 °C, SpO2 97%
+• Rx addome: anse intestinali distese da gas, assenza di aria libera
+• Hb 11,2 g/dl, potassio 3,9 mmol/l
+• Diuresi 50 ml/h, medicazioni asciutte
+
+R – RACCOMANDAZIONI
+Per l'ostetrica/o del turno di notte:
+[ ] mantenere il digiuno e l'infusione di Ringer lattato a 80 ml/h
+[ ] somministrare paracetamolo 1 g ev ogni 8 ore (prossima dose alle 22:00)
+[ ] somministrare enoxaparina 4000 UI sc alle 22:00
+[ ] mobilizzare la paziente entro mezzanotte
+[ ] rilevare i parametri vitali alle 22:00, 02:00 e 06:00
+
+Chiamare il ginecologo di guardia anche per uno solo di questi segni:
+- vomito ripetuto
+- FC oltre 110
+- TC oltre 38 °C
+- dolore in aumento
+
+Domani, 21/10, alle 07:30 la dott.ssa Panchuk rivaluta la paziente e decide se può riprendere ad alimentarsi.
+
+Consegna completata alle 20:55
+Federico Antoniazzi, ostetrico, matr. EMP-268838

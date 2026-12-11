@@ -1,0 +1,45 @@
+Předmět: Bezpečnostní zpravodaj, říjen 2026: nové tlačítko Nahlásit podezřelou zprávu
+
+Lipomost média a.s. | Zpravodaj pro všechny zaměstnance
+
+Dobrý den,
+
+v říjnu Vás prosíme o dvě věci: podezřelé zprávy hlaste novým tlačítkem a do 30. října dokončete krátký kurz. Říjen je Evropským měsícem kybernetické bezpečnosti a 15. října si hlášení poprvé společně nacvičíme.
+
+JAK POZNÁTE RIZIKOVOU ZPRÁVU
+
+Zpozorněte, když zpráva
+• tlačí na to, abyste něco udělali hned, třeba pod hrozbou zablokování účtu,
+• nečekaně žádá o změnu platebních údajů,
+• obsahuje QR kód, který vede na přihlašovací stránku.
+
+I zpráva bez překlepů a s firemním logem může být podvodná. Když si nejste jistí, neklikejte na odkazy, neotvírejte přílohy a zprávu nahlaste. Planý poplach nevadí.
+
+CO SE STANE PO KLIKNUTÍ NA TLAČÍTKO
+
+Tlačítko Nahlásit podezřelou zprávu najdete v poštovním programu nad otevřenou zprávou. Bezpečnostní tým zprávu prověří a do jednoho pracovního dne Vám odpoví, zda je v pořádku. Do té doby na ni nereagujte.
+
+Zadali jste už na podezřelé stránce heslo? Okamžitě si ho změňte a zavolejte na service desk. Kdo chybu poctivě ohlásí, tomu žádný postih nehrozí. Čím dřív se o ní dozvíme, tím snáz zabráníme škodě.
+
+KDO MÁ CO NA STAROSTI
+
+• Vedoucí týmu dohlédne na to, aby kurz dokončili všichni jeho členové.
+• Správce systému po Vás nikdy nechce heslo, ani po telefonu, ani v chatu. Kdo o něj žádá, není správce.
+• Schvalovatel platby si změnu účtu vždy ověří telefonicky. Nové číslo nikdy nepotvrzuje odpovědí na e-mail.
+
+NÁCVIK VE ČTVRTEK 15. ŘÍJNA
+
+Během dne Vám přijde cvičná zpráva. Poznáte-li ji, nahlaste ji stejně jako skutečnou a kolegům ji neprozrazujte. Zveřejníme jen celkový podíl nahlášených zpráv. Výsledky jednotlivců ani týmů porovnávat nebudeme.
+
+KURZ NA 20 MINUT
+
+Kurz najdete v e-learningovém systému a můžete ho kdykoli přerušit. Dozvíte se v něm,
+• jak si vytvořit heslovou frázi, kterou si zapamatujete,
+• jak funguje dvoufázové přihlášení a proč nepotvrzovat výzvu, kterou jste nevyvolali,
+• jak bezpečně pracovat na cestách, například ve vlaku nebo na veřejné Wi-Fi.
+
+Kurz dokončete nejpozději v pátek 30. října. Celkové výsledky nácviku přineseme v listopadovém čísle. S dotazy se obracejte na service desk.
+
+Děkujeme, že hlásíte i zprávy, které se nakonec ukážou jako neškodné.
+
+Tým IT bezpečnosti, Lipomost média a.s.

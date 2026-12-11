@@ -1,0 +1,32 @@
+INCIDENTA IERAKSTS – IEROBEŽOTA PIEEJAMĪBA
+2026. gada 7. oktobris, SIA Kvēlene Tehnika
+
+Iemesls: neveiksmīgs darbinieku portāla laidiens 4.8, kura dēļ kļuva redzami paslēptie melnraksti. Šis ieraksts attiecas tikai uz vienu no tiem, Francišeka Skarbinska profila melnrakstu; pārējos izskata atsevišķi.
+Kam pieejams: datu aizsardzības kontaktpersonai un sagatavotājai Austrai Punculei. Laidienu kanālā redzama tikai A saruna, bet B saruna tikai tās dalībniekiem.
+
+Iesaistītie darbinieki
+Guntis Brūvelis – DevOps inženieris
+Austra Puncule – IT atbalsta speciāliste
+Francišeks Skarbinskis – pārdošanas vadītājs
+
+A SARUNA. Slack, laidienu kanāls
+
+9.18 Austra Puncule (austra.puncule): Kopš portāla laidiena 4.8, kas darbojas no 8.50, visi redz paslēptos melnrakstus. Lūdzu, nelieciet šeit ne saites, ne melnrakstu saturu. Ar skartajiem sazināsimies privāti.
+9.21 Guntis Brūvelis (guntis.bruvelis): Portālu atslēdzu un sāku atjaunot versiju 4.7. Ja kas steidzams, zvaniet: 25 214 406.
+9.32 Guntis Brūvelis (guntis.bruvelis): Cēlonis: jaunā lapas veidne neņem vērā redzamības pazīmi. Kļūdainajā veidnē ir ceļš '/personal/<username>' un kontakts 'vards.uzvards@example.com'. Tie ir paraugi, nevis īsti lietotāji.
+9.41 Guntis Brūvelis (guntis.bruvelis): 4.7 atkal darbojas.
+9.42 Austra Puncule (austra.puncule): Paldies, Gunti! Pārbaudu.
+
+B SARUNA. Slack, privāta, trīs dalībnieki
+
+9.23 Austra Puncule (austra.puncule): Francišek, šī ir lapa, kuras melnrakstu redzēju atvērtu: https://share.kvelene-tehnika.lv/personal/skarbinskis_franciseks. Tagad tā nav pieejama.
+9.24 Datu aizsardzības kontaktpersona: Lapu atvērt nevaru, bet izvērtēšana jāsāk tūlīt. Kādi dati bija melnrakstā?
+9.27 Francišeks Skarbinskis (fskarbinskis): Tur bija rakstīts, ka esmu arodbiedrības biedrs un politiskās partijas biedrs. Nosaukumus šeit nerakstīšu.
+9.44 Austra Puncule (austra.puncule): Pārbaudīju: melnraksta nav ne lapā, ne meklēšanas rezultātos.
+9.46 Datu aizsardzības kontaktpersona: Austra, vajadzēs sarakstu ar visiem, kas lapu atvēra no 8.50 līdz 9.21. Lūdzu abus neko nepārsūtīt uz citiem kanāliem.
+
+TURPMĀKĀ RĪCĪBA
+• Līdz 11.00 Austra Puncule nosūta kontaktpersonai lapas apmeklējumu sarakstu.
+• Kontaktpersona izvērtē pārkāpumu un to, vai 72 stundu laikā, skaitot no plkst. 9.18, par to jāpaziņo Datu valsts inspekcijai. Par rezultātu tā informē Francišeku Skarbinski.
+• Guntis Brūvelis pievieno redzamības pazīmes testu un 12. oktobrī piedāvā jaunu laidienu. Laidiens 4.8 paliek bloķēts.
+• Ieraksta un B sarunas pieejamības ierobežojumi paliek spēkā.

@@ -1,0 +1,36 @@
+Centralita Cloud 6.4: notas de la versión
+Disponible el miércoles 25 de noviembre de 2026
+
+Lonvera Telecomunicaciones · Producto Empresas · 18 de noviembre de 2026
+Para empresas usuarias y distribuidores
+
+La actualización se instalará el 25 de noviembre, entre las 22:00 y las 23:30 h. Durante ese intervalo puede haber cortes en las llamadas de hasta dos minutos.
+
+NOVEDADES
+• Devolución de llamada. Si la cola está llena, quien llama puede pedir que le devuelvan la llamada en lugar de esperar.
+• Horarios por cola. Cada cola puede tener su propio horario de atención.
+• Exportación en CSV. Los resultados diarios se descargan agrupados por cola, sin datos de las personas que llaman.
+
+CAMBIO EN LA API
+La versión 1 del servicio de colas dejará de funcionar el 31 de enero de 2027. Las integraciones deben pasar a la versión 2 y autenticarse con OAuth 2.0. Hasta esa fecha funcionarán las dos versiones.
+
+INFORMES AVANZADOS (OPCIONAL)
+Este módulo permite comparar la actividad de varias sedes y programar el envío de informes. No es necesario para usar las novedades anteriores ni se activa con la actualización.
+
+Tarifa | Precio por sede y mes, sin IVA
+Empresas | 29,00 €
+Distribuidores | 21,00 €
+
+El módulo se contrata para cada sede desde el portal de empresas.
+
+INCIDENCIAS
+Corregida: ya no se duplican los avisos de llamadas perdidas.
+Pendiente: tras el cambio de hora, el gráfico semanal puede mostrar las llamadas con una hora de retraso. El error solo afecta al gráfico; las exportaciones diarias son correctas. Está previsto corregirlo en la versión 6.4.1.
+
+FECHAS
+24 de noviembre: fecha límite para que los administradores comprueben qué versión de la API utilizan.
+25 de noviembre: publicación de la versión 6.4.
+16 de diciembre: fecha prevista para la versión 6.4.1.
+31 de enero de 2027: cierre de la versión 1 de la API.
+
+Si necesitan ayuda para preparar la actualización o contratar el módulo, pueden abrir una consulta en el portal de empresas de Lonvera.

@@ -1,0 +1,228 @@
+{
+  "identifiers": {
+    "age": {
+      "ageFilterStrategies": [
+        {
+          "strategy": "REDACT"
+        }
+      ]
+    },
+    "bankRoutingNumber": {
+      "bankRoutingNumberFilterStrategies": [
+        {
+          "strategy": "REDACT"
+        }
+      ]
+    },
+    "bitcoinAddress": {
+      "bitcoinAddressFilterStrategies": [
+        {
+          "strategy": "REDACT"
+        }
+      ]
+    },
+    "canadaSin": {
+      "canadaSinFilterStrategies": [
+        {
+          "strategy": "REDACT"
+        }
+      ]
+    },
+    "city": {
+      "cityFilterStrategies": [
+        {
+          "strategy": "REDACT"
+        }
+      ]
+    },
+    "county": {
+      "countyFilterStrategies": [
+        {
+          "strategy": "REDACT"
+        }
+      ]
+    },
+    "creditCard": {
+      "creditCardFilterStrategies": [
+        {
+          "strategy": "REDACT"
+        }
+      ]
+    },
+    "currency": {
+      "currencyFilterStrategies": [
+        {
+          "strategy": "REDACT"
+        }
+      ]
+    },
+    "date": {
+      "dateFilterStrategies": [
+        {
+          "strategy": "REDACT"
+        }
+      ]
+    },
+    "driversLicense": {
+      "driversLicenseFilterStrategies": [
+        {
+          "strategy": "REDACT"
+        }
+      ]
+    },
+    "ein": {
+      "einFilterStrategies": [
+        {
+          "strategy": "REDACT"
+        }
+      ]
+    },
+    "emailAddress": {
+      "emailAddressFilterStrategies": [
+        {
+          "strategy": "REDACT"
+        }
+      ]
+    },
+    "firstName": {
+      "firstNameFilterStrategies": [
+        {
+          "strategy": "REDACT"
+        }
+      ]
+    },
+    "hospital": {
+      "hospitalFilterStrategies": [
+        {
+          "strategy": "REDACT"
+        }
+      ]
+    },
+    "ibanCode": {
+      "ibanCodeFilterStrategies": [
+        {
+          "strategy": "REDACT"
+        }
+      ]
+    },
+    "ipAddress": {
+      "ipAddressFilterStrategies": [
+        {
+          "strategy": "REDACT"
+        }
+      ]
+    },
+    "itin": {
+      "itinFilterStrategies": [
+        {
+          "strategy": "REDACT"
+        }
+      ]
+    },
+    "macAddress": {
+      "macAddressFilterStrategies": [
+        {
+          "strategy": "REDACT"
+        }
+      ]
+    },
+    "passportNumber": {
+      "passportNumberFilterStrategies": [
+        {
+          "strategy": "REDACT"
+        }
+      ]
+    },
+    "person": {
+      "phEyeConfiguration": {
+        "modelPath": "ph-eye-pii-en-small",
+        "labels": [
+          "name"
+        ],
+        "threshold": 0.9
+      },
+      "phEyeFilterStrategies": [
+        {
+          "strategy": "REDACT"
+        }
+      ]
+    },
+    "phoneNumber": {
+      "phoneNumberFilterStrategies": [
+        {
+          "strategy": "REDACT"
+        }
+      ]
+    },
+    "phoneNumberExtension": {
+      "phoneNumberExtensionFilterStrategies": [
+        {
+          "strategy": "REDACT"
+        }
+      ]
+    },
+    "ssn": {
+      "ssnFilterStrategies": [
+        {
+          "strategy": "REDACT"
+        }
+      ]
+    },
+    "state": {
+      "stateFilterStrategies": [
+        {
+          "strategy": "REDACT"
+        }
+      ]
+    },
+    "stateAbbreviation": {
+      "stateAbbreviationFilterStrategies": [
+        {
+          "strategy": "REDACT"
+        }
+      ]
+    },
+    "streetAddress": {
+      "streetAddressFilterStrategies": [
+        {
+          "strategy": "REDACT"
+        }
+      ]
+    },
+    "surname": {
+      "surnameFilterStrategies": [
+        {
+          "strategy": "REDACT"
+        }
+      ]
+    },
+    "trackingNumber": {
+      "trackingNumberFilterStrategies": [
+        {
+          "strategy": "REDACT"
+        }
+      ]
+    },
+    "url": {
+      "urlFilterStrategies": [
+        {
+          "strategy": "REDACT"
+        }
+      ]
+    },
+    "vin": {
+      "vinFilterStrategies": [
+        {
+          "strategy": "REDACT"
+        }
+      ]
+    },
+    "zipCode": {
+      "zipCodeFilterStrategies": [
+        {
+          "strategy": "REDACT"
+        }
+      ]
+    }
+  }
+}

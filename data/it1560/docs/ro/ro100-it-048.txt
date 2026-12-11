@@ -1,0 +1,42 @@
+CERERE DE MODIFICARE CHG-1048
+Regulă de firewall pentru noul punct de lucru din Ploiești, Muntalia Agro SRL
+Data: 16 octombrie 2026 | Stare: trimisă spre aprobare
+
+Solicitant: Aurel Ciobotariu, specialist salarizare, Muntalia Agro SRL
+Întocmită de: Magdalena Retegan, consultantă IT, Florivale Servicii IT SRL, magdalena.r@florivaleservicii.ro
+Interval de lucru: joi, 22 octombrie 2026, 19:00–20:00
+
+1. MOTIV
+Punctul de lucru se deschide pe 26 octombrie. Din acea zi, Aurel Ciobotariu lucrează acolo și are nevoie de aplicația de salarizare de la sediul central din București. Regulile actuale blochează tot traficul dinspre punctul de lucru spre rețeaua de servere.
+
+2. MODIFICARE
+a) Tunel IPsec nou între sediul central (196.204.183.176) și firewallul punctului de lucru (48.77.129.171). Echipamentul se verifică după adresa MAC a portului extern: 7C:1F:D8:5C:58:4D.
+b) Regulă nouă, cu jurnalizare:
+   sursă: 172.18.213.5 (stația lui Aurel Ciobotariu)
+   destinație: 172.16.89.108 (serverul de salarizare)
+   serviciu: HTTPS, TCP 443
+   acțiune: permite
+Restul traficului de la punctul de lucru spre rețeaua de servere rămâne blocat. Nu se deschide nimic spre internet.
+
+3. IMPACT
+Niciunul la punctul de lucru, care nu este încă deschis și nu are alt tunel. La sediul central nu apar întreruperi.
+
+4. TESTE, 22 octombrie
+- Magdalena Retegan verifică dacă tunelul este activ.
+- Aurel Ciobotariu deschide pagina de autentificare a aplicației de salarizare.
+- Attila Szász verifică dacă accesul de pe altă stație din punctul de lucru este blocat.
+
+5. REVENIRE
+Dacă un test nu reușește, Magdalena Retegan restaurează până la 20:00 configurația salvată pe ambele firewalluri și elimină astfel tunelul și regula nouă.
+
+6. APROBARE
+Pe 15 octombrie 2026, managerul de infrastructură al Muntalia a acceptat în scris riscul accesului de la punctul de lucru la serverul de salarizare. L-a delegat pe Attila Szász să înregistreze aprobarea, exclusiv pentru CHG-1048. Acesta din urmă poate aproba modificarea numai în forma descrisă aici. Orice regulă mai permisivă se supune din nou aprobării managerului.
+
+Aprobator delegat: Attila Szász, operator service desk, Muntalia Agro SRL
+Termen: 20 octombrie 2026, ora 12:00
+Decizie: [ ] aprobată   [ ] respinsă   Data: __________
+
+Implementare: 22 octombrie. Magdalena Retegan înregistrează rezultatul testelor până la 20:30.
+
+Magdalena Retegan
+consultantă IT

@@ -1,0 +1,33 @@
+Da: Edoardo Quagliotto <edoardoquagliotto@nidoria-cybersecurity.it>
+A: ufficio amministrazione e finanza di Albarenza Risorse Umane; Angela Paglialunga <a.paglialunga@albarenza-risorse.it>; Nadiia Stefanyshyn <n.stefanyshyn@albarenza-risorse.it>
+Data: 11/11/2026
+Oggetto: Segnalazione di phishing NID-2026-0418: falsa richiesta di Bruno Lencioni, pagamento bloccato
+
+Buongiorno a tutti,
+
+riepilogo la truffa segnalata dall'ufficio finanza ieri, 10/11/2026, alle 11:26. Non è stato addebitato nulla; in fondo trovate i compiti di ciascuno.
+
+Il messaggio
+È arrivato alle 10:52 ad a.paglialunga@albarenza-risorse.it, in copia ad apaglialunga83@home.example. Come mittente appariva Bruno Lencioni, socio amministratore, che però non l'ha inviato. Chiedeva buoni regalo per 4.800,00 € entro le 12:00 e aggiungeva: «non chiamarmi, sono in riunione». Dall'intestazione risulta il server 140.146.214.43. Non riporto l'indirizzo del falso mittente; il link, reso inutilizzabile, è hxxps://buoni-regalo[.]example/conferma.
+
+Come è stata preparata
+Entrambi gli indirizzi della dottoressa Paglialunga e il suo ruolo di responsabile vendite erano pubblici su https://home.albarenza-risorse.it/~angela.paglialunga: il truffatore può averli presi da lì. L'indirizzo privato non serviva; ora la pagina è visibile solo al personale.
+
+La carta
+Alle 11:08 Angela Paglialunga ha inserito sul sito falso i dati della carta aziendale **** **** **** 4122. Alle 11:21 ha chiesto conferma all'ufficio finanza, che si è accorto della truffa e ci ha chiamati. La carta è bloccata dalle 11:34; la banca ha confermato che non ci sono state operazioni.
+
+I blocchi
+Alle 11:40 Nadiia Stefanyshyn, cloud architect, ha bloccato il server di invio e il sito falso e ha eliminato il messaggio dalla casella di lavoro. Dalla ricerca nella posta non risultano altri destinatari.
+
+Che cosa resta da fare
+- Ufficio finanza: confermare la carta sostitutiva entro il 13/11/2026. Per ogni richiesta insolita, chiamare sempre Lencioni al numero già noto, mai a quello indicato nel messaggio.
+- Angela Paglialunga: eliminare oggi, 11/11, la copia nella casella privata e avvisarmi se riceve altri messaggi simili.
+- Nadiia Stefanyshyn: controllare fino al 18/11 se ci sono nuovi tentativi.
+
+Cordiali saluti
+
+Edoardo Quagliotto
+Consulente informatico
+Nidoria Cybersecurity S.r.l.
+Via del Fieno 28, 34138 Trieste
+edoardoquagliotto@nidoria-cybersecurity.it

@@ -1,0 +1,48 @@
+Frá: Sæmundur Sveinbjarnarson <saemundur@muninnstafraenar.is>
+Til: Jónína Sumarliðadóttir <jonina.sumarlidadottir@hnufubakur-heildverslun.is>
+Dags.: þriðjudagur 20. október 2026
+Efni: Tilboð í endurhönnun netkerfis
+
+Sæl Jónína,
+
+takk fyrir síðast. Eftir skoðunina hjá ykkur í Borgarnesi 15. október sendi ég hér fast verðtilboð í endurhönnun netkerfisins á skrifstofunni og í lagernum, svo þú getir lagt það fyrir yfirmann þinn.
+
+Staðan í dag
+Skrifstofa og lager eru á einu flötu neti og þráðlausa netið í lagernum dettur út á milli aðgangspunkta. Það truflar handskannana, sem missa tenginguna þegar starfsfólk færir sig á milli rekka.
+
+Verkþættir
+1. Úttekt á núverandi kerfi og mæling á þráðlausu neti í lagernum.
+2. Hönnun á nýju neti með aðskildum VLAN-um fyrir skrifstofu, lager, skanna, gesti og prentara.
+3. Uppsetning og stilling á VLAN-um og eldvegg, endurstaðsetning aðgangspunkta og reiki (roaming) stillt fyrir skannana.
+4. Skjölun: netteikning, IP-skipulag og leiðbeiningar fyrir ykkur.
+
+Úttekt og hönnun taka tvo daga. Uppsetningin sjálf tekur tvo daga og ég myndi vinna hana á föstudegi og laugardegi svo lagerinn stoppi sem minnst. Hálfur dagur fer í prófanir með skönnunum og frágang skjala.
+
+Verð
+| Liður | Magn | Einingarverð | Samtals |
+|---|---|---|---|
+| Ráðgjöf og vinna | 4,5 dagar | 100.000 kr. | 450.000 kr. |
+| Ferðakostnaður Neskaupstaður–Borgarnes | 1 | 18.000 kr. | 18.000 kr. |
+| Samtals án VSK | | | 468.000 kr. |
+| VSK 24% | | | 112.320 kr. |
+| Samtals með VSK | | | 580.320 kr. |
+
+Búnaður (aðgangspunktar, rofar) er ekki innifalinn. Ég get mælt með búnaði, en þið kaupið hann beint af ykkar birgja.
+
+Seljandi
+Muninn stafrænar lausnir – Sæmundur Sveinbjarnarson, einstaklingur í atvinnurekstri
+Völvufell 21, 740 Neskaupstaður
+Kt. 040995-5879, VSK-nr. 845300
+Greiðist inn á reikning 0515-26-023504
+
+Kaupandi
+Hnúfubakur heildverslun ehf., Þverholt 5, 310 Borgarnes, kt. 590187-8369
+Tengiliður: Jónína Sumarliðadóttir, tæknimaður
+
+Skilmálar
+Tilboðið gildir til 19. nóvember 2026. Ég get byrjað vikuna eftir að það er samþykkt. 30% eru reikningsfærð við samþykki, 174.096 kr., og eftirstöðvarnar, 406.224 kr., við afhendingu.
+
+Bestu kveðjur,
+Sæmundur Sveinbjarnarson
+sjálfstætt starfandi netráðgjafi, Muninn stafrænar lausnir
+Sími 847 5703

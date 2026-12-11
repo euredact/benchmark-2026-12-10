@@ -1,0 +1,31 @@
+# Presidio as shipped: predefined recognizers for each language (load_predefined_recognizers), spaCy NER with
+# Presidio's default entity mapping, default score threshold (0: everything Presidio returns). The only choice made
+# here is the spaCy model per language: the large model for each, as Presidio's English default (en_core_web_lg).
+models:
+  en: en_core_web_lg
+  fr: fr_core_news_lg
+  de: de_core_news_lg
+  nl: nl_core_news_lg
+  pl: pl_core_news_lg
+  da: da_core_news_lg  # added 2026-11-21 for the Danish parts of IT-360 / HR-360 / MED-360
+  sv: sv_core_news_lg  # sv, no, fi, et: added 2026-11-26 for MESSY-1000, the same mechanical extension
+  "no": nb_core_news_lg  # as Danish (Norwegian Bokmål model; "no" quoted, YAML reads a bare no as false)
+  fi: fi_core_news_lg
+  et: xx_ent_wiki_sm  # spaCy has no Estonian pipeline: its multilingual NER model (PER, LOC, ORG)
+  es: es_core_news_lg  # es, it, pt, ro, el, hr, sl, lt: spaCy models; bg, cs, sk, hu, lv: spaCy has none, so its
+  it: it_core_news_lg  # multilingual NER model. Added 2026-12-01 for EU-100, the same mechanical extension as
+  pt: pt_core_news_lg  # Danish and sv/no/fi/et (no tuning for these languages: their scores are a floor)
+  ro: ro_core_news_lg
+  el: el_core_news_lg
+  hr: hr_core_news_lg
+  sl: sl_core_news_lg
+  lt: lt_core_news_lg
+  bg: xx_ent_wiki_sm
+  cs: xx_ent_wiki_sm
+  sk: xx_ent_wiki_sm
+  hu: xx_ent_wiki_sm
+  lv: xx_ent_wiki_sm
+  ga: xx_ent_wiki_sm  # ga, mt, is: spaCy has none; its multilingual NER model. Added 2026-12-09 for bench-20261206
+  mt: xx_ent_wiki_sm
+  is: xx_ent_wiki_sm
+score_threshold: 0.0

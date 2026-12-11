@@ -1,0 +1,39 @@
+Laboratório de Análises Clínicas Dunavela, Lda.
+Travessa das Conchas, 89, 5.º Esq., 7000-655 Évora
+
+RESULTADO DE RASTREIO DE PORTADORES – CFTR E NBN
+
+Resultado principal: portador heterozigótico de NBN c.657_661del5
+
+Nome: Bohdan Vasylkiv
+Data de nascimento: 15/12/1992
+Processo: P289085
+Requisitante: médico geneticista, Hospital Privado Landoril
+Cópia (com consentimento): Dr.ª Nilda Muanza Nsimba, médica especialista em Oncologia Médica do mesmo hospital
+
+1. Motivo e amostra
+Consulta de aconselhamento genético em 12/10/2026, antes do pedido. Consentimentos escritos separados para teste e cópia. Sangue colhido em 19/10/2026, antes da gravidez planeada. A ascendência eslava oriental motivou a pesquisa dirigida da variante fundadora NBN. Sem antecedentes de cancro nem de infeções de repetição.
+
+2. Resultados
+Execução: Alessandro Inojosa Pitanga, técnico superior de análises clínicas
+
+Gene | Resultado | Classificação
+NBN | c.657_661del5 em heterozigotia | variante patogénica
+CFTR | nenhuma variante patogénica entre as pesquisadas | painel negativo
+
+Um painel negativo não exclui todas as variantes.
+
+3. Interpretação
+A heterozigotia para NBN não permite diagnosticar síndrome de Nijmegen; o utente não tem diagnóstico desta síndrome. O risco para um filho depende do resultado da companheira. Na consulta pós-teste, o médico geneticista explica-lhe o resultado de portador e propõe à companheira aconselhamento e teste de NBN. Só depois a Dr.ª Nilda Muanza Nsimba analisará o resultado à luz dos antecedentes pessoais e da história familiar de cancro, sem estimar o risco apenas com base neste relatório.
+
+4. Família
+O médico geneticista esclarece com o utente se este pretende informar o irmão, Vasyl Vasylkiv, da possibilidade de aconselhamento genético antes de qualquer teste. Nem o laboratório nem o hospital contactam familiares.
+
+5. Seguimento
+O médico geneticista comunica o resultado na consulta pós-teste de Genética no Landoril, em 10/11/2026. A Dr.ª Nilda Nsimba não o transmite antes; na consulta seguinte, abordará a história oncológica familiar. A decisão sobre o teste da companheira cabe ao casal; a de informar o irmão cabe ao utente.
+
+Relatório verificado pela direção clínica do laboratório.
+
+Évora, 3 de novembro de 2026
+António Manuel Miguéis Carrapato
+médico interno de Patologia Clínica
